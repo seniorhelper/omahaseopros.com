@@ -76,7 +76,7 @@ h4 { font-family: 'Barlow Condensed', sans-serif; font-size: 1.25rem; font-weigh
 p { font-size: 1.05rem; font-weight: 400; max-width: 72ch; }
 strong { font-weight: 700; color: var(--corn); }
 
-a { color: var(--red); text-decoration: none; transition: color 0.2s; }
+a { color: #e8132a; text-decoration: none; transition: color 0.2s; }
 a:hover { color: var(--corn); }
 
 :focus-visible {
@@ -112,7 +112,7 @@ a:hover { color: var(--corn); }
   text-transform: uppercase;
   padding: 4px 12px;
   border: 1px solid var(--red);
-  color: var(--red);
+  color: #ef3f52;
   border-radius: 2px;
   margin-bottom: 1rem;
 }
@@ -791,7 +791,7 @@ a.logo-text:hover { color: var(--white); }
   color: #777;
   margin-bottom: 20px;
 }
-.chart-note { font-size: 0.78rem; color: #666; margin-top: 12px; max-width: none; line-height: 1.6; }
+.chart-note { font-size: 0.78rem; color: #838383; margin-top: 12px; max-width: none; line-height: 1.6; }
 .chart-note em { color: #888; font-style: normal; text-transform: uppercase; letter-spacing: 0.12em; font-family: 'Barlow Condensed', sans-serif; font-size: 0.72rem; }
 
 /* Bar chart CSS */
@@ -1453,7 +1453,7 @@ footer {
   flex-wrap: wrap;
   gap: 12px;
 }
-.footer-bottom p { font-size: 0.8rem; color: #444; max-width: none; }
+.footer-bottom p { font-size: 0.8rem; color: #757575; max-width: none; }
 .footer-bottom a { color: #666; }
 .footer-bottom a:hover { color: var(--corn); }
 
@@ -1698,7 +1698,7 @@ footer {
   border-top: 1px solid rgba(0,0,0,0.10);
 }
 .footer-brand p { color: #5A5A5A; }
-.footer-nav-title { color: #9A9A9A; }
+.footer-nav-title { color: #757575; }
 .footer-links a { color: #444444; }
 .footer-links a:hover { color: var(--red); }
 footer .phone-link { color: var(--black) !important; }
@@ -1707,7 +1707,7 @@ footer .phone-link:hover { color: var(--red) !important; }
 .footer-network a { color: var(--red); }
 .footer-network a:hover { color: var(--black); }
 .footer-bottom { border-top: 1px solid rgba(0,0,0,0.10); }
-.footer-bottom p { color: #888888; }
+.footer-bottom p { color: #757575; }
 .footer-bottom a { color: #555555; }
 .footer-bottom a:hover { color: var(--red); }
 
@@ -1955,7 +1955,7 @@ footer .phone-link:hover { color: var(--red) !important; }
 .map-group { margin-top: 44px; }
 .map-group > h2 {
   font-family: 'Barlow Condensed', sans-serif; font-size: 0.78rem; font-weight: 700;
-  letter-spacing: 0.2em; text-transform: uppercase; color: var(--red);
+  letter-spacing: 0.2em; text-transform: uppercase; color: #ef3f52;
   padding-bottom: 12px; border-bottom: 2px solid rgba(255,255,255,0.1); margin-bottom: 4px;
 }
 .map-row { display: grid; grid-template-columns: 1fr 300px; gap: 24px; padding: 20px 0; border-bottom: 1px solid rgba(255,255,255,0.06); align-items: start; }
@@ -1963,7 +1963,7 @@ footer .phone-link:hover { color: var(--red) !important; }
 .map-row h3 a { color: var(--white); }
 .map-row h3 a:hover { color: var(--corn); }
 .map-row p { font-size: 0.9rem; color: #9C9C9C; max-width: none; }
-.map-url { font-family: var(--mono); font-size: 0.76rem; color: #5F5F5F; word-break: break-all; padding-top: 4px; }
+.map-url { font-family: var(--mono); font-size: 0.76rem; color: #838383; word-break: break-all; padding-top: 4px; }
 .map-tools { margin-top: 9px; display: flex; flex-wrap: wrap; gap: 6px; }
 .map-tool {
   font-family: 'Barlow Condensed', sans-serif; font-size: 0.68rem; font-weight: 700;
@@ -1994,6 +1994,14 @@ footer .phone-link:hover { color: var(--red) !important; }
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-W75RFLGV62"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-W75RFLGV62');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/install.js" defer></script>
+<style>p a:not([class]):not(nav a),li a:not([class]):not(nav a):not(header a):not(footer a):not(:only-child),main li a:not([class]):not(nav a){text-decoration:underline}</style>
+<style>img.foot-logo{object-fit:contain}</style>
+<script src="/lead-send.js" defer></script>
 </head>
 <body>
 
@@ -2083,7 +2091,7 @@ footer .phone-link:hover { color: var(--red) !important; }
       <a class="sug" href="/omaha-web-designer/"><b>Web Design</b><span>Static, Shopify and WordPress builds that produce calls.</span></a>
       <a class="sug" href="/contact/"><b>Contact</b><span>Call 1-800-481-8638, or send a message and hear back in a day.</span></a>
     </div>
-    <p class="chart-note reveal" style="margin-top:34px;">Still stuck? The full <a href="/sitemap.html">sitemap</a> lists every page on the site. If you followed a link from somewhere else and it broke, we would genuinely like to know — that is the kind of thing this whole site is about.</p>
+    <p class="chart-note reveal" style="margin-top:34px;">Still stuck? The full <a href="/sitemap/">sitemap</a> lists every page on the site. If you followed a link from somewhere else and it broke, we would genuinely like to know — that is the kind of thing this whole site is about.</p>
   </div>
 </section>
 
@@ -2135,7 +2143,7 @@ footer .phone-link:hover { color: var(--red) !important; }
           <li><a href="/#services">Omaha SEO Guide</a></li>
           <li><a href="/#scorecard">Do This First</a></li>
           <li><a href="/contact/">Contact</a></li>
-          <li><a href="/sitemap.html">Sitemap</a></li>
+          <li><a href="/sitemap/">Sitemap</a></li>
         </ul>
       </div>
     </div>
@@ -2148,10 +2156,11 @@ footer .phone-link:hover { color: var(--red) !important; }
     </p>
 
     <div class="footer-bottom">
-      <p>© 2026 Omaha SEO Pros. All rights reserved. | <a href="/sitemap.html">Sitemap</a> | <a href="/sitemap.xml">XML Sitemap</a> | <a href="/llms.txt">llms.txt</a></p>
+      <p>© 2026 Omaha SEO Pros. All rights reserved. | <a href="/sitemap/">Sitemap</a> | <a href="/sitemap.xml">XML Sitemap</a> | <a href="/llms.txt">llms.txt</a></p>
       <p>Powered by <a href="https://eyetoad.com" target="_blank" rel="noopener nofollow">EyeToAd.com</a></p>
     </div>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 
 <!-- THANK YOU MODAL -->
@@ -2180,7 +2189,7 @@ footer .phone-link:hover { color: var(--red) !important; }
 
   // Endpoint is assembled at submit time so it never appears in the raw HTML.
   function buildEndpoint() {
-    var f = ['aHR0cHM6Ly9mb3Jtc3VibWl0LmNvL2FqYXgv', 'aW5mbw==', 'QA==', 'ZXlldG9hZC5jb20='];
+    var f = ['aHR0cHM6Ly9jbGllbnRzLmV5ZXRvYWQuY29tL2xlYWQvc2VuZC5waHA='];
     var out = '';
     for (var i = 0; i < f.length; i++) { out += atob(f[i]); }
     return out;

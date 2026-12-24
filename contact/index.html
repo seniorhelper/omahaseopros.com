@@ -61,7 +61,7 @@ body{
   -webkit-font-smoothing:antialiased;overflow-x:hidden;
 }
 img,svg{max-width:100%;height:auto}
-a{color:var(--blue-dk);text-underline-offset:3px;text-decoration-thickness:1.5px}
+a{color:#e8132a;text-underline-offset:3px;text-decoration-thickness:1.5px}
 a:hover{color:var(--amber-hot)}
 h1,h2,h3,h4{font-family:var(--serif);font-weight:900;line-height:1.1;letter-spacing:-.018em;margin:0 0 .5em;color:var(--ink)}
 h1{font-size:clamp(2.1rem,6.2vw,4.1rem);letter-spacing:-.03em}
@@ -221,7 +221,7 @@ header.site.stuck{box-shadow:0 6px 24px rgba(8,21,36,.09)}
 /* ---- section accents: each block gets its own color identity ---- */
 .acc-blue{--acc:var(--blue-dk)} .acc-teal{--acc:var(--teal)} .acc-violet{--acc:var(--violet)}
 .acc-coral{--acc:var(--coral)} .acc-lime{--acc:var(--lime)} .acc-amber{--acc:var(--amber-hot)}
-[class*="acc-"] .eyebrow{color:var(--acc)}
+[class*="acc-"] .eyebrow{color:#348228}
 [class*="acc-"] .svc::after{background:linear-gradient(90deg,var(--acc),var(--amber))}
 [class*="acc-"] .svc:hover{border-color:var(--acc)}
 [class*="acc-"] .svc-ico{background:linear-gradient(140deg,color-mix(in srgb,var(--acc) 18%,transparent),rgba(255,180,61,.16))}
@@ -255,7 +255,7 @@ header.site.stuck{box-shadow:0 6px 24px rgba(8,21,36,.09)}
 .trust-cell:last-child{border-right:none}
 .trust-num{font-family:var(--serif);font-size:clamp(1.6rem,3.4vw,2.3rem);font-weight:900;color:var(--ink);line-height:1;letter-spacing:-.03em}
 .trust-num small{font-size:.5em;color:var(--blue-dk)}
-.trust-lbl{font-size:.78rem;font-weight:600;color:var(--tx-soft);text-transform:uppercase;letter-spacing:.09em;margin-top:8px}
+.trust-lbl{font-size:.78rem;font-weight:600;color:#65778f;text-transform:uppercase;letter-spacing:.09em;margin-top:8px}
 @media(max-width:760px){
   .trust-grid{grid-template-columns:1fr 1fr}
   .trust-cell:nth-child(2){border-right:none}
@@ -305,9 +305,9 @@ header.site.stuck{box-shadow:0 6px 24px rgba(8,21,36,.09)}
   padding:clamp(20px,3vw,32px);box-shadow:var(--sh);
 }
 .chart-title{font-family:var(--sans);font-size:.98rem;font-weight:800;color:var(--ink);margin:0 0 4px}
-.chart-sub{font-size:.8rem;color:var(--tx-soft);margin:0 0 22px}
+.chart-sub{font-size:.8rem;color:#65778f;margin:0 0 22px}
 .bar-row{display:grid;grid-template-columns:34px 1fr 58px;align-items:center;gap:11px;margin-bottom:9px}
-.bar-pos{font-size:.78rem;font-weight:700;color:var(--tx-soft);text-align:right}
+.bar-pos{font-size:.78rem;font-weight:700;color:#65778f;text-align:right}
 .bar-track{height:26px;background:var(--cream2);border-radius:6px;overflow:hidden}
 .bar-fill{
   height:100%;width:0;border-radius:6px;
@@ -316,13 +316,13 @@ header.site.stuck{box-shadow:0 6px 24px rgba(8,21,36,.09)}
 }
 .bar-row.top .bar-fill{background:linear-gradient(90deg,var(--amber-hot),var(--amber))}
 .bar-val{font-size:.84rem;font-weight:800;color:var(--ink);font-variant-numeric:tabular-nums}
-.chart-src{font-size:.74rem;color:var(--tx-soft);margin:18px 0 0;line-height:1.5}
-.chart-src a{color:var(--tx-soft)}
+.chart-src{font-size:.74rem;color:#65778f;margin:18px 0 0;line-height:1.5}
+.chart-src a{color:#65778f}
 .stat-stack{display:grid;gap:16px}
 .stat-box{background:var(--paper);border:1px solid var(--line);border-left:4px solid var(--amber);border-radius:12px;padding:20px 22px;box-shadow:var(--sh-sm)}
 .stat-big{font-family:var(--serif);font-size:clamp(1.9rem,4.4vw,2.7rem);font-weight:900;color:var(--ink);line-height:1;letter-spacing:-.03em;font-variant-numeric:tabular-nums}
 .stat-box p{font-size:.93rem;color:var(--tx-mid);margin:9px 0 0;line-height:1.55}
-.stat-box cite{display:block;font-size:.73rem;color:var(--tx-soft);font-style:normal;margin-top:8px}
+.stat-box cite{display:block;font-size:.73rem;color:#65778f;font-style:normal;margin-top:8px}
 
 /* ============ SERVICES ============ */
 .svc-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
@@ -403,11 +403,11 @@ header.site.stuck{box-shadow:0 6px 24px rgba(8,21,36,.09)}
 .q{display:flex;align-items:flex-start;gap:14px;padding:15px 0;border-bottom:1px solid var(--line)}
 .q:last-of-type{border-bottom:none}
 .q-txt{flex:1;font-size:.96rem;line-height:1.5;color:var(--tx)}
-.q-txt small{display:block;font-size:.8rem;color:var(--tx-soft);margin-top:3px;line-height:1.45}
+.q-txt small{display:block;font-size:.8rem;color:#65778f;margin-top:3px;line-height:1.45}
 .toggle{display:flex;gap:6px;flex-shrink:0;background:var(--cream2);padding:4px;border-radius:9px}
 .toggle button{
   border:none;background:transparent;font-family:var(--sans);font-size:.83rem;font-weight:700;
-  padding:7px 15px;border-radius:7px;cursor:pointer;color:var(--tx-soft);transition:background .2s,color .2s;
+  padding:7px 15px;border-radius:7px;cursor:pointer;color:#5c6d83;transition:background .2s,color .2s;
 }
 .toggle button[aria-pressed="true"]{background:var(--ink);color:#fff}
 .toggle button.no[aria-pressed="true"]{background:var(--red);color:#fff}
@@ -499,7 +499,7 @@ header.site.stuck{box-shadow:0 6px 24px rgba(8,21,36,.09)}
 .mathrow{display:flex;align-items:center;gap:12px;background:var(--cream2);border-radius:10px;padding:13px 15px;margin-bottom:16px}
 .mathrow label{font-size:.88rem;font-weight:700;color:var(--ink);margin:0;flex:1}
 .mathrow input{width:88px;padding:9px 11px;border:1.5px solid var(--line);border-radius:8px;font-size:1rem;text-align:center;font-family:var(--sans)}
-.formnote{font-size:.79rem;color:var(--tx-soft);margin:14px 0 0;line-height:1.5;text-align:center}
+.formnote{font-size:.79rem;color:#627489;margin:14px 0 0;line-height:1.5;text-align:center}
 .formmsg{display:none;border-radius:10px;padding:15px 17px;font-size:.92rem;line-height:1.55;margin-bottom:16px}
 .formmsg.show{display:block}
 .formmsg.ok{background:rgba(47,185,138,.12);border:1px solid rgba(47,185,138,.4);color:#136B4E}
@@ -601,7 +601,7 @@ footer.site a:hover{color:var(--amber)}
 .lgc{font-family:var(--sans)}
 .lgc h1,.lgc h2,.lgc h3,.lgc h4{font-family:var(--serif);letter-spacing:-.018em}
 .lgc h1,.lgc h2,.lgc h3,.lgc h4{color:inherit}
-.lgc a{color:var(--blue-dk)}
+.lgc a{color:#ef3f52}
 .lgc a:hover{color:var(--amber-hot)}
 
 .lgc{
@@ -637,7 +637,7 @@ footer.site a:hover{color:var(--amber)}
   letter-spacing: 0.08em;
   text-transform: uppercase;
   line-height: 1.25;
-}.lgc p{ font-size: 1.05rem; font-weight: 400; max-width: 72ch; }.lgc strong{ font-weight: 700; color: var(--corn); }.lgc a{ color: var(--red); text-decoration: none; transition: color 0.2s; }.lgc a:hover{ color: var(--corn); }.lgc :focus-visible{
+}.lgc p{ font-size: 1.05rem; font-weight: 400; max-width: 72ch; }.lgc strong{ font-weight: 700; color: var(--corn); }.lgc a{ color: #ef3f52; text-decoration: none; transition: color 0.2s; }.lgc a:hover{ color: var(--corn); }.lgc :focus-visible{
   outline: 3px solid var(--corn);
   outline-offset: 2px;
 }.lgc .skip-link{
@@ -661,7 +661,7 @@ footer.site a:hover{color:var(--amber)}
   text-transform: uppercase;
   padding: 4px 12px;
   border: 1px solid var(--red);
-  color: var(--red);
+  color: #ef3f52;
   border-radius: 2px;
   margin-bottom: 1rem;
 }.lgc .tag--corn{
@@ -959,7 +959,7 @@ footer.site a:hover{color:var(--amber)}
 }.lgc .form-status.ok{ display: block; background: rgba(29,185,84,0.12); color: #0f7a38; }.lgc .form-status.warn{ display: block; background: rgba(245,200,0,0.16); color: #8a6d00; }.lgc .form-status.err{ display: block; background: rgba(232,19,42,0.1); color: #b80e20; }.lgc .form-guarantee{
   text-align: center;
   font-size: 0.78rem;
-  color: #888;
+  color: #757575;
   margin-top: 12px;
 }.lgc .ticker{
   background: var(--red);
@@ -1154,7 +1154,7 @@ footer.site a:hover{color:var(--amber)}
   text-transform: uppercase;
   color: #777;
   margin-bottom: 20px;
-}.lgc .chart-note{ font-size: 0.78rem; color: #666; margin-top: 12px; max-width: none; line-height: 1.6; }.lgc .chart-note em{ color: #888; font-style: normal; text-transform: uppercase; letter-spacing: 0.12em; font-family: 'Barlow Condensed', sans-serif; font-size: 0.72rem; }.lgc .bar-chart{ display: flex; gap: 8px; align-items: flex-end; height: 160px; margin-bottom: 12px; }.lgc .bar-wrap{ display: flex; flex-direction: column; align-items: center; flex: 1; gap: 6px; height: 100%; justify-content: flex-end; }.lgc .bar{
+}.lgc .chart-note{ font-size: 0.78rem; color: #838383; margin-top: 12px; max-width: none; line-height: 1.6; }.lgc .chart-note em{ color: #888; font-style: normal; text-transform: uppercase; letter-spacing: 0.12em; font-family: 'Barlow Condensed', sans-serif; font-size: 0.72rem; }.lgc .bar-chart{ display: flex; gap: 8px; align-items: flex-end; height: 160px; margin-bottom: 12px; }.lgc .bar-wrap{ display: flex; flex-direction: column; align-items: center; flex: 1; gap: 6px; height: 100%; justify-content: flex-end; }.lgc .bar{
   width: 100%;
   border-radius: 3px 3px 0 0;
   position: relative;
@@ -1353,7 +1353,7 @@ footer.site a:hover{color:var(--amber)}
   font-size: 0.85rem;
   color: var(--white);
   margin-bottom: 8px;
-}.lgc .process-step p{ font-size: 0.8rem; color: #777; max-width: none; }.lgc .math-section{ background: var(--black); padding: 100px 0; }.lgc .customer-math{
+}.lgc .process-step p{ font-size: 0.8rem; color: #848484; max-width: none; }.lgc .math-section{ background: var(--black); padding: 100px 0; }.lgc .customer-math{
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 60px;
@@ -1887,7 +1887,7 @@ footer.site a:hover{color:var(--amber)}
   letter-spacing: 0.1em;
   text-transform: uppercase;
   margin-bottom: 8px;
-}.lgc .tool-readout{ font-size: 0.88rem; color: #999; margin-bottom: 18px; max-width: none; min-height: 66px; }.lgc .tool-panel .btn{ width: 100%; text-align: center; font-size: 0.98rem; padding: 14px 18px; }.lgc .tool-disclaimer{ font-size: 0.74rem; color: #5A5A5A; margin-top: 14px; max-width: none; line-height: 1.55; }.lgc .data-section{ background: var(--black); padding: 100px 0; }.lgc .data-shell{
+}.lgc .tool-readout{ font-size: 0.88rem; color: #999; margin-bottom: 18px; max-width: none; min-height: 66px; }.lgc .tool-panel .btn{ width: 100%; text-align: center; font-size: 0.98rem; padding: 14px 18px; }.lgc .tool-disclaimer{ font-size: 0.74rem; color: #838383; margin-top: 14px; max-width: none; line-height: 1.55; }.lgc .data-section{ background: var(--black); padding: 100px 0; }.lgc .data-shell{
   display: grid;
   grid-template-columns: 1.15fr 1fr;
   gap: 56px;
@@ -1938,7 +1938,7 @@ footer.site a:hover{color:var(--amber)}
 @media (prefers-reduced-motion: reduce) {.lgc .reveal{ opacity: 1; transform: none; }.lgc .hbar-fill{ transition: none; }.lgc .ring-fill{ transition: none; }
 }.lgc{ --mono: 'IBM Plex Mono', 'Courier New', monospace; }.lgc .breadcrumb-bar{ background: var(--charcoal); padding: 12px 0; border-bottom: 1px solid rgba(255,255,255,0.06); }.lgc .breadcrumb{ list-style: none; display: flex; align-items: center; flex-wrap: wrap; gap: 9px;
   font-family: 'Barlow Condensed', sans-serif; font-size: 0.78rem; letter-spacing: 0.1em;
-  text-transform: uppercase; color: #777; margin: 0; padding: 0; }.lgc .breadcrumb li{ display: flex; align-items: center; gap: 9px; }.lgc .breadcrumb li + li::before{ content: '\203A'; color: #4A4A4A; font-size: 0.9rem; }.lgc .breadcrumb a{ color: #999; }.lgc .breadcrumb a:hover{ color: var(--corn); }.lgc .breadcrumb li[aria-current="page"]{ color: var(--corn); }.lgc .reveal[style*="--i"]{ transition-delay: calc(var(--i) * 65ms); }.lgc .dial-hero{ background: var(--charcoal); padding: 74px 0 66px; position: relative; overflow: hidden; border-bottom: 1px solid rgba(255,255,255,0.07); }.lgc .dial-hero .hero-bg-grid, .lgc .dial-hero .hero-bg-glow{ position: absolute; }.lgc .dial-inner{ position: relative; text-align: center; max-width: 900px; margin: 0 auto; }.lgc .dial-eyebrow{
+  text-transform: uppercase; color: #777; margin: 0; padding: 0; }.lgc .breadcrumb li{ display: flex; align-items: center; gap: 9px; }.lgc .breadcrumb li + li::before{ content: '\203A'; color: #4A4A4A; font-size: 0.9rem; }.lgc .breadcrumb a{ color: #999; }.lgc .breadcrumb a:hover{ color: var(--corn); }.lgc .breadcrumb li[aria-current="page"]{ color: #d31126; }.lgc .reveal[style*="--i"]{ transition-delay: calc(var(--i) * 65ms); }.lgc .dial-hero{ background: var(--charcoal); padding: 74px 0 66px; position: relative; overflow: hidden; border-bottom: 1px solid rgba(255,255,255,0.07); }.lgc .dial-hero .hero-bg-grid, .lgc .dial-hero .hero-bg-glow{ position: absolute; }.lgc .dial-inner{ position: relative; text-align: center; max-width: 900px; margin: 0 auto; }.lgc .dial-eyebrow{
   font-family: var(--mono); font-size: 0.74rem; font-weight: 600; letter-spacing: 0.22em;
   text-transform: uppercase; color: var(--red); margin-bottom: 18px;
 }.lgc .dial-hero h1{ font-size: clamp(2rem, 5vw, 3.2rem); color: var(--white); margin-bottom: 26px; }.lgc a.dial{
@@ -1965,7 +1965,7 @@ footer.site a:hover{color:var(--amber)}
   padding: 18px 20px; cursor: pointer; transition: all 0.18s;
 }.lgc .route-opt:hover{ border-color: rgba(245,200,0,0.4); }.lgc .route-opt[aria-pressed="true"]{ border-color: var(--corn); background: rgba(245,200,0,0.06); }.lgc .route-opt .rdot{ flex-shrink: 0; width: 11px; height: 11px; border-radius: 50%; border: 2px solid #4A4A4A; margin-top: 5px; transition: all 0.18s; }.lgc .route-opt[aria-pressed="true"] .rdot{ background: var(--corn); border-color: var(--corn); }.lgc .route-opt b{ display: block; font-family: 'Barlow', sans-serif; font-size: 1rem; font-weight: 700; color: var(--white); margin-bottom: 3px; }.lgc .route-opt span{ font-size: 0.87rem; color: #9C9C9C; line-height: 1.45; }.lgc .route-brief{ background: var(--charcoal); border: 1px solid rgba(255,255,255,0.09); border-radius: 8px; padding: 22px 24px; margin-top: 22px; }.lgc .route-brief h3{ font-family: 'Barlow Condensed', sans-serif; font-size: 0.76rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--corn); text-transform: uppercase; margin-bottom: 12px; }.lgc .route-brief ul{ list-style: none; }.lgc .route-brief li{ font-size: 0.9rem; color: #B0B0B0; padding: 8px 0 8px 18px; position: relative; border-bottom: 1px solid rgba(255,255,255,0.05); }.lgc .route-brief li:last-child{ border-bottom: none; }.lgc .route-brief li::before{ content: '\2022'; position: absolute; left: 0; color: var(--red); }.lgc .route-brief .rlink{ display: inline-block; margin-top: 14px; font-family: 'Barlow Condensed', sans-serif; font-size: 0.82rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; }.lgc .tl{ display: grid; grid-template-columns: repeat(4, 1fr); gap: 0; margin-top: 44px; position: relative; }.lgc .tl::before{ content: ''; position: absolute; top: 21px; left: 12%; right: 12%; height: 2px; background: linear-gradient(90deg, var(--red), var(--corn), var(--red)); }.lgc .tl-step{ text-align: center; padding: 0 16px; position: relative; }.lgc .tl-dot{
   width: 44px; height: 44px; border-radius: 50%; background: var(--black);
-  border: 2px solid var(--red); color: var(--red);
+  border: 2px solid var(--red); color: #ed1e34;
   font-family: var(--mono); font-size: 0.82rem; font-weight: 600;
   display: flex; align-items: center; justify-content: center;
   margin: 0 auto 16px; position: relative; z-index: 1;
@@ -2055,7 +2055,7 @@ footer.site h4{color:var(--ink)!important}
 footer.site a{color:var(--tx-mid)!important}
 footer.site a:hover{color:var(--amber-hot)!important}
 footer.site .foot-grid{border-bottom:1px solid var(--line)!important}
-footer.site .foot-bot{color:var(--tx-soft)!important}
+footer.site .foot-bot{color:#65778f!important}
 .foot-logo{height:132px!important;width:auto;display:block;filter:none!important;opacity:1!important;margin-bottom:6px}
 @media(max-width:640px){.foot-logo{height:92px!important}}
 .foot-brand{display:block!important}
@@ -2084,8 +2084,8 @@ footer.site .foot-bot{color:var(--tx-soft)!important}
 .step-n{-webkit-text-stroke-color:var(--acc)!important}
 .step{border-top:4px solid var(--acc)}
 .chip{background:rgba(255,255,255,.14)!important;border-color:rgba(255,255,255,.3)!important}
-.trust-cell:nth-child(1) .trust-num{color:var(--coral)}
-.trust-cell:nth-child(2) .trust-num{color:var(--teal)}
+.trust-cell:nth-child(1) .trust-num{color:#ff5b48}
+.trust-cell:nth-child(2) .trust-num{color:#17a29a}
 .trust-cell:nth-child(3) .trust-num{color:var(--violet)}
 .trust-cell:nth-child(4) .trust-num{color:var(--amber-hot)}
 .area-cloud span:nth-child(3n+1):hover{border-color:var(--coral);color:var(--coral)}
@@ -2127,6 +2127,15 @@ footer.site .foot-bot{color:var(--tx-soft)!important}
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-W75RFLGV62"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-W75RFLGV62');</script>
 <script>(function(){function s(n,p){try{gtag('event',n,p)}catch(e){}}document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="tel:"]');if(a)s('phone_click',{phone_number:a.getAttribute('href').slice(4),link_text:(a.textContent||'').trim().slice(0,60)})},true);document.addEventListener('submit',function(e){var f=e.target;if(!f||f.getAttribute('role')==='search'||/search/i.test(f.id+' '+f.className+' '+(f.action||'')))return;var id=f.id||f.getAttribute('name')||f.className||'form';if(/estimat|calc/i.test(id+' '+(f.action||'')))s('estimator_use',{form_id:id});s('generate_lead',{form_id:id})},true);window.etAB=function(n,v){var k='etab_'+n,x;try{x=localStorage.getItem(k)}catch(e){}if(!x||v.indexOf(x)<0){x=v[Math.floor(Math.random()*v.length)];try{localStorage.setItem(k,x)}catch(e){}}s('ab_view',{experiment:n,variant:x});try{gtag('set','user_properties',{['ab_'+n]:x})}catch(e){}document.documentElement.setAttribute('data-ab-'+n,x);return x}})();</script>
+<meta property="og:image" content="https://omahaseopros.com/images/omaha-seo-hero.png">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta http-equiv="Content-Security-Policy" content="object-src 'none'; base-uri 'self'; upgrade-insecure-requests">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<script src="/install.js" defer></script>
+<style>p a:not([class]):not(nav a),li a:not([class]):not(nav a):not(header a):not(footer a):not(:only-child),main li a:not([class]):not(nav a){text-decoration:underline}</style>
+<style>img.foot-logo{object-fit:contain}</style>
+<script src="/lead-send.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -2190,7 +2199,7 @@ footer.site .foot-bot{color:var(--tx-soft)!important}
         1-800-481-8638
       </a>
 
-      <p class="dial-sub">Toll free. No phone tree, no call centre, no gatekeeper. If we're on another line, leave a message and you'll get a call back the same day.</p>
+      <p class="dial-sub">Toll free. No phone tree, no call center, no gatekeeper. If we're on another line, leave a message and you'll get a call back the same day.</p>
 
       <div class="dial-status" id="dialStatus">
         <span class="pip" aria-hidden="true"></span>
@@ -2209,7 +2218,7 @@ footer.site .foot-bot{color:var(--tx-soft)!important}
 
       <div class="answer-block">
         <p>Call 1-800-481-8638 toll free between 8:00 AM and 6:00 PM Central, Monday to Friday. Outside those hours, use the form below and you'll get a reply the next business morning.</p>
-        <p>There's no chatbot and no call centre. The person who answers is the person who'd build and run your strategy.</p>
+        <p>There's no chatbot and no call center. The person who answers is the person who'd build and run your strategy.</p>
       </div>
     </div>
 
@@ -2485,7 +2494,7 @@ footer.site .foot-bot{color:var(--tx-soft)!important}
     <div class="faq-list reveal">
       <div class="faq-item">
         <button class="faq-q" type="button" id="faq-q1" aria-expanded="false" aria-controls="faq-a1" onclick="toggleFaq(this)">How do I contact Omaha SEO Pros?<span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><p>Call 1-800-481-8638 toll free between 8:00 AM and 6:00 PM Central, Monday to Friday. Outside those hours, use the form on this page and you will get a reply the next business morning. There is no call centre and no chatbot — the person who answers is the person who does the work.</p></div>
+        <div class="faq-a" id="faq-a1" role="region" aria-labelledby="faq-q1"><p>Call 1-800-481-8638 toll free between 8:00 AM and 6:00 PM Central, Monday to Friday. Outside those hours, use the form on this page and you will get a reply the next business morning. There is no call center and no chatbot — the person who answers is the person who does the work.</p></div>
       </div>
 
       <div class="faq-item">
@@ -2540,7 +2549,7 @@ footer.site .foot-bot{color:var(--tx-soft)!important}
         <h2>No Rush. Everything's On The Site.</h2>
         <p>Plenty of people work through the pages before they call, and honestly that makes for a better first conversation. Start with the <a href="/">Omaha SEO</a> overview if you want the shape of the work, or go straight to the <a href="/free-seo-audit-omaha/">free audit</a> and run the 20-point self-check yourself.</p>
         <p>Wondering about cost? The <a href="/omaha-seo-pricing/">pricing guide</a> lays out six named industry surveys and why they disagree by three times. Deciding between agencies? <a href="/how-to-choose-an-seo-company-in-omaha/">How to choose an SEO company</a> gives you ten questions to ask — including us.</p>
-        <p>And if the real issue is nearby customers not finding you, that's <a href="/local-seo-omaha/">local SEO</a>. If assistants keep naming competitors, that's <a href="/ai-search-optimization-omaha/">AI search optimisation</a>. If the site itself is the bottleneck, start with <a href="/omaha-web-designer/">web design</a>.</p>
+        <p>And if the real issue is nearby customers not finding you, that's <a href="/local-seo-omaha/">local SEO</a>. If assistants keep naming competitors, that's <a href="/ai-search-optimization-omaha/">AI search optimization</a>. If the site itself is the bottleneck, start with <a href="/omaha-web-designer/">web design</a>.</p>
       </div>
 
       <div class="wd-stack">
@@ -2571,11 +2580,11 @@ footer.site .foot-bot{color:var(--tx-soft)!important}
   <p>Telephone: 1-800-481-8638, toll free. This is the only phone number for the business.</p>
   <p>Hours: Monday through Friday, 8:00 AM to 6:00 PM Central Time. Closed Saturday and Sunday.</p>
   <p>Contact methods: telephone during business hours, or the contact form on this page at any time. Response commitment is a reply within one business day. Messages left outside business hours are answered the next business morning.</p>
-  <p>The person who answers the phone is the person who does the work. There is no call centre, no chatbot and no receptionist.</p>
+  <p>The person who answers the phone is the person who does the work. There is no call center, no chatbot and no receptionist.</p>
   <p>Work is carried out by phone, email and screen share. The fastest way to reach the business is the toll-free number during business hours.</p>
   <p>Free with no obligation and no credit card: SEO audit, competitor analysis, written scope and quote. The business keeps everything produced even if it hires a different agency.</p>
   <p>Service area: Omaha, Bellevue, Papillion, La Vista, Gretna, Elkhorn, Ralston, Millard, Bennington, Springfield, Waterloo, Valley, Fort Calhoun, Plattsmouth, Fremont, Blair, Ashland, Wahoo and Lincoln in Nebraska; Council Bluffs, Carter Lake and Glenwood in Iowa; plus clients nationwide.</p>
-  <p>Services: SEO, local SEO, AI search optimisation, generative engine optimisation, web design and development, pay-per-click advertising, conversion rate optimisation and sales training. Operating since 2012.</p>
+  <p>Services: SEO, local SEO, AI search optimization, generative engine optimization, web design and development, pay-per-click advertising, conversion rate optimization and sales training. Operating since 2012.</p>
 </div>
 
 
@@ -2628,7 +2637,7 @@ footer.site .foot-bot{color:var(--tx-soft)!important}
           <li><a href="/#service-area">Service area</a></li>
           <li><a href="/projects/">Our work</a></li>
           <li><a href="https://www.searchconverts.com/" rel="noopener nofollow">Search Converts</a></li>
-          <li><a href="/sitemap.html">Sitemap</a></li>
+          <li><a href="/sitemap/">Sitemap</a></li>
           <li><a href="/llms.txt">llms.txt</a></li>
         </ul>
       </div>
@@ -2638,6 +2647,7 @@ footer.site .foot-bot{color:var(--tx-soft)!important}
       <span class="powered">Powered by <a href="https://eyetoad.com/" rel="noopener nofollow">Eye To Ad Media</a> &mdash; A+ BBB accredited, 5.0 across 60 reviews</span>
     </div>
   </div>
+<div class="site-util" style="padding:14px 16px;text-align:center;font-size:14px;line-height:1.6"><a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/privacy/">Privacy</a> &middot; <a style="color:inherit;text-decoration:underline;display:inline-block;padding:8px 6px" href="/accessibility/">Accessibility</a></div>
 </footer>
 
 
@@ -2893,7 +2903,7 @@ if(form){
     fd.append('_template','table');
     fd.append('_captcha','false');
 
-    var ep = atob('aHR0cHM6Ly9mb3Jtc3VibWl0LmNvL2FqYXgv') + addr('aW5mbw==','ZXlldG9hZC5jb20=');
+    var ep = 'https://clients.eyetoad.com/lead/send.php';
 
     fetch(ep,{method:'POST',headers:{'Accept':'application/json'},body:fd})
       .then(function(r){ return r.json().catch(function(){ return {}; }); })
@@ -3089,7 +3099,7 @@ form.addEventListener('submit',function(e){ e.preventDefault(); handle(inp.value
 
   // Endpoint is assembled at submit time so it never appears in the raw HTML.
   function buildEndpoint() {
-    var f = ['aHR0cHM6Ly9mb3Jtc3VibWl0LmNvL2FqYXgv', 'aW5mbw==', 'QA==', 'ZXlldG9hZC5jb20='];
+    var f = ['aHR0cHM6Ly9jbGllbnRzLmV5ZXRvYWQuY29tL2xlYWQvc2VuZC5waHA='];
     var out = '';
     for (var i = 0; i < f.length; i++) { out += atob(f[i]); }
     return out;
