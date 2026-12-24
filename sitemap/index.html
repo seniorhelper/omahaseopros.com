@@ -2059,6 +2059,7 @@ footer .phone-link:hover { color: var(--red) !important; }
 <style>p a:not([class]):not(nav a),li a:not([class]):not(nav a):not(header a):not(footer a):not(:only-child),main li a:not([class]):not(nav a){text-decoration:underline}</style>
 <style>img.foot-logo{object-fit:contain}p>a:not([class]):not(.lgc *),li>a:not([class]):not(.lgc *):not(nav a){color:#d41125}</style>
 <script src="/lead-send.js" defer></script>
+<noscript><style>.rv,.reveal,.lgc .reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 
@@ -2136,7 +2137,7 @@ footer .phone-link:hover { color: var(--red) !important; }
     <div class="plain-inner">
       <p class="plain-eyebrow">Sitemap · Updated August 2026</p>
       <h1>Every Page On <em>This Site.</em></h1>
-      <p>Every page on the site, plus fourteen free tools. Nothing behind a form. If you would rather have the machine-readable version, it is at <a href="/sitemap.xml">/sitemap.xml</a>.</p>
+      <p>Every page on the site, plus the free tools. Nothing behind a form. If you would rather have the machine-readable version, it is at <a href="/sitemap.xml">/sitemap.xml</a>.</p>
       <a href="tel:18004818638" class="btn btn--corn" style="margin-right:12px;">📞 1-800-481-8638</a>
       <a href="/free-seo-audit-omaha/" class="btn btn--outline">Free Audit</a>
     </div>
@@ -2218,6 +2219,13 @@ footer .phone-link:hover { color: var(--red) !important; }
       </div>
       <div class="map-row">
         <div>
+          <h3><a href="/council-bluffs-seo/">Council Bluffs SEO</a></h3>
+          <p>Local search for Iowa-side businesses and Omaha companies that work on both sides of the river.</p>
+        </div>
+        <div class="map-url">omahaseopros.com/council-bluffs-seo/</div>
+      </div>
+      <div class="map-row">
+        <div>
           <h3><a href="/lincoln-ne-seo/">Lincoln NE SEO</a></h3>
           <p>Why Lincoln needs its own plan, how Lincoln searches, and one site versus two for businesses serving both cities.</p>
         </div>
@@ -2247,7 +2255,7 @@ footer .phone-link:hover { color: var(--red) !important; }
       <div class="map-row">
         <div>
           <h3><a href="/blog/">Blog Index</a></h3>
-          <p>Six practical guides on SEO, local search, AI search and web design, filterable by category. Also lists all fourteen free tools on the site in one place.</p>
+          <p>Practical guides on SEO, local search, AI search and web design, filterable by category. Also lists free tools from around the site.</p>
           <div class="map-tools"><span class="map-tool">Category Filters</span><span class="map-tool">Tools Index</span></div>
         </div>
         <div class="map-url">omahaseopros.com/blog/</div>
@@ -2290,6 +2298,20 @@ footer .phone-link:hover { color: var(--red) !important; }
           <p>The five Search Console reports worth ten minutes a month, and what clicks, impressions, CTR and position actually tell you.</p>
         </div>
         <div class="map-url">omahaseopros.com/blog/google-search-console-for-business-owners/</div>
+      </div>
+      <div class="map-row">
+        <div>
+          <h3><a href="/blog/google-ai-calls-nebraska/">Google's AI Calls Skip Nebraska. Iowa Isn't On The List.</a></h3>
+          <p>Google can phone a shop for a customer, but not in Nebraska. What to publish in Omaha, and what to say in Council Bluffs.</p>
+        </div>
+        <div class="map-url">omahaseopros.com/blog/google-ai-calls-nebraska/</div>
+      </div>
+      <div class="map-row">
+        <div>
+          <h3><a href="/blog/do-i-own-my-website/">Do You Actually Own Your Website?</a></h3>
+          <p>Twelve things to check, from the domain to your Google profile, and an email that asks your vendor for what is missing.</p>
+        </div>
+        <div class="map-url">omahaseopros.com/blog/do-i-own-my-website/</div>
       </div>
       <div class="map-row">
         <div>
@@ -2372,13 +2394,6 @@ footer .phone-link:hover { color: var(--red) !important; }
         </ul>
       </div>
     </div>
-
-    <p class="footer-network">
-      Omaha SEO Pros is part of the Search Converts agency network. Our sister agency
-      <a href="https://eyetoad.com/" rel="noopener nofollow">Eye To Ad Media</a> handles Denver SEO for Colorado businesses, and our
-      <a href="https://www.searchconverts.com/" rel="noopener nofollow">Search Converts</a> web design team builds and maintains sites across both markets.
-      Same conversion-first playbook, different metro.
-    </p>
 
     <div class="footer-bottom">
       <p>© 2026 Omaha SEO Pros. All rights reserved. | <a href="/sitemap/">Sitemap</a> | <a href="/sitemap.xml">XML Sitemap</a> | <a href="/llms.txt">llms.txt</a></p>
@@ -2473,6 +2488,7 @@ footer .phone-link:hover { color: var(--red) !important; }
 
       form.dataset.lastSend = String(Date.now());
       btn.disabled = true;
+      btn.dataset.rest = btn.textContent;
       btn.textContent = 'Sending...';
 
       var data = new FormData(form);
@@ -2503,7 +2519,7 @@ footer .phone-link:hover { color: var(--red) !important; }
         setStatus(msg, 'err', "That didn't go through — check your connection, or call 1-800-481-8638 and we'll take your details directly.");
       }).then(function () {
         btn.disabled = false;
-        btn.textContent = restLabel;
+        btn.textContent = btn.dataset.rest || restLabel;
       });
     });
   }
@@ -2654,5 +2670,6 @@ footer .phone-link:hover { color: var(--red) !important; }
 })();
 </script>
 
+<script src="/lead-source.js"></script>
 </body>
 </html>

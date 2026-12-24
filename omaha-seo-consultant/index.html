@@ -771,6 +771,8 @@ footer.site .foot-bot{color:#65778f!important}
 <style>img.foot-logo{object-fit:contain}p>a:not([class]):not(.lgc *),li>a:not([class]):not(.lgc *):not(nav a){color:#d41125}</style>
 <style>.numbox cite{color:#65778f!important}</style>
 <script src="/lead-send.js" defer></script>
+<noscript><style>.rv,.reveal,.lgc .reveal{opacity:1!important;transform:none!important}</style></noscript>
+<style>@media(max-width:760px){header.site .wrap,header.site>div{padding-left:14px!important;padding-right:14px!important}}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -827,7 +829,8 @@ footer.site .foot-bot{color:#65778f!important}
       <p style="margin-top:14px"><b>Right if</b> nobody on your side is going to open that document. No shame in it &mdash; you are running a business, not a marketing department.</p>
       <p style="margin-top:10px">More expensive, but the work actually happens. A plan nobody executes is worth exactly nothing, and we would rather you spent the money on the version that works.</p></div></div>
   </div>
-  <p class="narrow" style="text-align:center;margin:clamp(26px,3.5vw,38px) auto 0;color:var(--tx-mid)">If you are not sure, say so on the call and we will help you figure out which one fits. We have talked people out of retainers they did not need, and we have told people a consultation would just sit in their inbox.</p>
+  <p class="narrow" style="text-align:center;margin:clamp(26px,3.5vw,38px) auto 0;color:var(--tx-mid)">For what ongoing work costs, see <a href="/omaha-seo-pricing/">Omaha SEO pricing</a>. To compare companies, use the <a href="/how-to-choose-an-seo-company-in-omaha/">agency scorecard</a>. This page is for a plan or a second opinion, and before you change companies it is worth checking <a href="/blog/do-i-own-my-website/">who owns your accounts</a>.</p>
+<p>If you are not sure, say so on the call and we will help you figure out which one fits. We have talked people out of retainers they did not need, and we have told people a consultation would just sit in their inbox.</p>
   </div></section>
 
 <section class="tint-violet"><div class="wrap">
@@ -870,15 +873,15 @@ footer.site .foot-bot{color:#65778f!important}
       </a>
     </div>
     <div class="formcard rv d1">
-        <h3>Free visibility check</h3>
+        <h3>Book a consultation</h3>
         <p class="hint">Takes about a minute. No sales sequence, no spam, and we don't sell or share anything.</p>
 
         <div class="formmsg" id="fmsg" role="status" aria-live="polite"></div>
 
-        <form id="leadForm" novalidate>
+        <form id="leadForm" novalidate toolname="book_seo_consultation" tooldescription="Ask for an SEO consultation or a second opinion on current SEO work.">
           <div class="field two">
-            <div><label for="f-name">Your name</label><input type="text" id="f-name" name="name" autocomplete="name" required></div>
-            <div><label for="f-biz">Business name</label><input type="text" id="f-biz" name="business" autocomplete="organization" required></div>
+            <div><label for="f-name">Your name</label><input type="text" id="f-name" name="name" toolparamdescription="Contact name" autocomplete="name" required></div>
+            <div><label for="f-biz">Business name</label><input type="text" id="f-biz" name="business" toolparamdescription="Business name" autocomplete="organization" required></div>
           </div>
           <div class="field two">
             <div><label for="f-email">Email</label><input type="email" id="f-email" name="email" autocomplete="email" required></div>
@@ -886,11 +889,11 @@ footer.site .foot-bot{color:#65778f!important}
           </div>
           <div class="field">
             <label for="f-site">Website address</label>
-            <input type="text" id="f-site" name="website" placeholder="yourbusiness.com &mdash; or 'none yet'">
+            <input type="text" id="f-site" name="website" toolparamdescription="Current website address, or none yet" placeholder="yourbusiness.com &mdash; or 'none yet'">
           </div>
           <div class="field">
             <label for="f-help">What do you need help with?</label>
-            <select id="f-help" name="need">
+            <select id="f-help" name="need" toolparamdescription="Main thing the person wants help with">
               <option value="">Choose one</option>
               <option>My phone isn't ringing</option>
               <option>I'm paying an agency and can't tell if it works</option>
@@ -902,7 +905,7 @@ footer.site .foot-bot{color:#65778f!important}
           </div>
           <div class="field">
             <label for="f-msg">Anything else we should know?</label>
-            <textarea id="f-msg" name="message" placeholder="Optional. The more context, the better the first answer."></textarea>
+            <textarea id="f-msg" name="message" toolparamdescription="Optional extra details" placeholder="Optional. The more context, the better the first answer."></textarea>
           </div>
 
           <div class="mathrow">
@@ -916,7 +919,7 @@ footer.site .foot-bot{color:#65778f!important}
             <input type="text" id="_honey" name="_honey" tabindex="-1" autocomplete="off">
           </div>
 
-          <button type="submit" class="btn btn-primary btn-lg btn-block" id="submitBtn"><span class="sweep" aria-hidden="true"></span>Send It Over</button>
+          <button type="submit" class="btn btn-primary btn-lg btn-block" id="submitBtn"><span class="sweep" aria-hidden="true"></span>Book My Consultation</button>
           <p class="formnote">We reply within one business day, Monday to Friday.</p>
         <p class="form-legal" style="font-size:14px;line-height:1.5;margin:12px 0 0;grid-column:1/-1;flex-basis:100%">By sending this, you agree we may call, text or email you about your request. Reply STOP to any text to opt out. Consent is not a condition of purchase. <a href="/privacy/" style="color:inherit;text-decoration:underline">Privacy policy</a>.</p></form>
       </div>
@@ -969,7 +972,6 @@ footer.site .foot-bot{color:#65778f!important}
           <li><a href="/#fremont">About us</a></li>
           <li><a href="/#service-area">Service area</a></li>
           <li><a href="/projects/">Our work</a></li>
-          <li><a href="https://www.searchconverts.com/" rel="noopener nofollow">Search Converts</a></li>
           <li><a href="/sitemap/">Sitemap</a></li>
           <li><a href="/llms.txt">llms.txt</a></li>
         </ul>
@@ -1167,7 +1169,7 @@ var KB=[
 {k:['local seo','map pack','google business','gbp','google my business','near me','local search','maps'],
  a:["Local SEO is the map pack game &mdash; the three businesses that show up with the little map when someone searches 'plumber near me.' It runs on your Google Business Profile, your reviews, your citations being consistent, and having real pages for the places you serve.<br><br>Here's the useful bit: the map pack CTR curve is <em>flat</em>. Going from #1 to #3 barely costs you anything, unlike organic where it's brutal. Getting <em>in</em> is what matters.<br><br><a href='/local-seo-omaha/'>More on local SEO in Omaha</a>."]},
 {k:['ai','aio','geo','chatgpt','ai search','ai overview','perplexity','gemini','generative','answer engine','llm'],
- a:["This is the big shift. Google's AI answer panels now show on roughly 31% of searches, and when one appears, organic clicks drop hard &mdash; one study measured a 65% decline.<br><br>So being ranked underneath the answer isn't enough anymore. You need to be named <em>inside</em> it. That's AI search optimization: structured data engines can read, content shaped like an answer, and crawler access for GPTBot, ClaudeBot, PerplexityBot and the rest.<br><br><a href='/ai-search-optimization-omaha/'>Here's how that works</a>."]},
+ a:["This is the big shift. Google's AI answer panels answer a lot of searches on the page itself, and fewer people click when they do. First Page Sage put the top organic result at a 3.6% click rate with an AI answer above it and 22.6% without one (US data, March to August 2026).<br><br>So being ranked underneath the answer isn't enough anymore. You need to be named <em>inside</em> it. That's AI search optimization: structured data engines can read, content shaped like an answer, and crawler access for GPTBot, ClaudeBot, PerplexityBot and the rest.<br><br><a href='/ai-search-optimization-omaha/'>Here's how that works</a>."]},
 {k:['agentic','agents','ai agent','bots buying','agent shopping','machine readable'],
  a:["Agentics is the next layer. Soon it isn't a person browsing your site &mdash; it's an AI agent acting for them, comparing options and booking things. Agents don't squint at your pretty hero image. They read structured data.<br><br>So every page we build ships machine-readable service and contact data, an llms.txt reference file, and explicit permissions for AI crawlers. If an agent is shortlisting businesses in your category, you want to be parseable."]},
 {k:['ppc','google ads','adwords','paid','paid ads','display','remarketing','retargeting','pay per click'],
@@ -1197,7 +1199,7 @@ var KB=[
 {k:['who are you','about','your company','where are you','based','local','omaha based','office','address'],
  a:["We're a national agency, and Omaha is one of our core hubs. Our founder was born in Fremont, with family in Omaha, Lincoln and Schuyler &mdash; so this isn't a city page with the name swapped in.<br><br>We meet metro clients in person or on a call, whichever's easier. Most people pick the call. Building sites and search campaigns since 2012."]},
 {k:['why you','different','competitors','better','why should i','trust'],
- a:["Fair question. Three things:<br>&bull; We own and market our own businesses, so every tactic we use on you we've already paid for ourselves<br>&bull; Nothing is outsourced &mdash; the person who scopes it writes it and ships it<br>&bull; We run large local communities in Omaha, which is reach no competitor can buy<br><br>And we'll tell you when SEO is the wrong spend this quarter. That one costs us money and we do it anyway."]},
+ a:["Fair question. Three things:<br>&bull; We own and market our own businesses, so every tactic we use on you we've already paid for ourselves<br>&bull; You talk to the person doing the work, not an account manager<br>&bull; We run large local communities in Omaha, which is reach no competitor can buy<br><br>And we'll tell you when SEO is the wrong spend this quarter. That one costs us money and we do it anyway."]},
 {k:['audit','free audit','check my site','review my site','analyze'],
  a:["The <a href='/free-seo-audit-omaha/'>free audit</a> is genuinely free &mdash; no card, no forced sales call, no form wall. Run the 20-point self-check yourself in about ten minutes and keep the results.<br><br>There's also a <a href='/#scorecard'>10-question visibility scorecard</a> right on the homepage that gives you a score and your top three fixes."]},
 {k:['already have an seo','current agency','paying someone','my agency','fire','switch'],
@@ -1412,12 +1414,12 @@ if(form){
           say('ok','Got it, '+name.split(' ')[0]+'. We\u2019ll look at your site before we reply, so the first answer is a useful one. Expect to hear from us within one business day. If it\u2019s urgent, call 1-800-481-8638.');
         } else {
           say('warn','We couldn\u2019t confirm that went through. Please call 1-800-481-8638 or email us directly so nothing gets lost.');
-          btn.disabled=false; btn.innerHTML='<span class="sweep"></span>Send It Over';
+          btn.disabled=false; btn.innerHTML='<span class="sweep"></span>Book My Consultation';
         }
       })
       .catch(function(){
         say('warn','That didn\u2019t send \u2014 it may be your connection. Please call 1-800-481-8638 or email us directly so we don\u2019t miss you.');
-        btn.disabled=false; btn.innerHTML='<span class="sweep"></span>Send It Over';
+        btn.disabled=false; btn.innerHTML='<span class="sweep"></span>Book My Consultation';
       });
   });
 }
@@ -1574,5 +1576,6 @@ var mo=new MutationObserver(function(){ if(p.classList.contains('open')) stage.h
 mo.observe(p,{attributes:true,attributeFilter:['class']});
 })();
 </script>
+<script src="/lead-source.js"></script>
 </body>
 </html>

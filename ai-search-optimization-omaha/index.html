@@ -2118,6 +2118,9 @@ footer.site .foot-bot{color:#65778f!important}
 <style>p a:not([class]):not(nav a),li a:not([class]):not(nav a):not(header a):not(footer a):not(:only-child),main li a:not([class]):not(nav a){text-decoration:underline}</style>
 <style>img.foot-logo{object-fit:contain}</style>
 <script src="/lead-send.js" defer></script>
+<noscript><style>.rv,.reveal,.lgc .reveal{opacity:1!important;transform:none!important}</style></noscript>
+<style>@media(max-width:1024px){.lgc .hero-inner>*,.lgc .hero-inner>* *{min-width:0}}@media(max-width:640px){.lgc h1,.lgc h2{overflow-wrap:break-word}.lgc .container *{min-width:0}.lgc .container .btn{white-space:normal;max-width:100%}.lgc h1{font-size:clamp(2rem,9.4vw,3rem)}}</style>
+<style>@media(max-width:760px){header.site .wrap,header.site>div{padding-left:14px!important;padding-right:14px!important}}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -2193,7 +2196,7 @@ footer.site .foot-bot{color:#65778f!important}
     <div class="form-card" id="top-form">
       <h2>Free AI Visibility Audit</h2>
       <p class="form-sub">We'll run your buyer prompts and show you what comes back.</p>
-      <form id="heroForm" novalidate>
+      <form id="heroForm" novalidate toolname="request_ai_visibility_check" tooldescription="Ask for a free check of how AI assistants describe a business.">
         <input type="hidden" name="_subject" value="New lead — omahaseopros.com — AI Search Page">
         <input type="hidden" name="source_site" value="omahaseopros.com/ai-search-optimization-omaha/">
         <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none;">
@@ -2201,7 +2204,7 @@ footer.site .foot-bot{color:#65778f!important}
 
         <div class="form-group">
           <label for="name-top">Your Name</label>
-          <input type="text" id="name-top" name="user_name" placeholder="John Smith" autocomplete="name" required>
+          <input type="text" id="name-top" name="user_name" toolparamdescription="Contact name" placeholder="John Smith" autocomplete="name" required>
         </div>
         <div class="form-group">
           <label for="phone-top">Phone Number</label>
@@ -2209,7 +2212,7 @@ footer.site .foot-bot{color:#65778f!important}
         </div>
         <div class="form-group">
           <label for="biz-top">Business Name</label>
-          <input type="text" id="biz-top" name="business_name" placeholder="Omaha Roofing Co." autocomplete="organization" required>
+          <input type="text" id="biz-top" name="business_name" toolparamdescription="Business name" placeholder="Omaha Roofing Co." autocomplete="organization" required>
         </div>
         <div class="form-group">
           <label for="prompt-top">What Would a Customer Ask an AI To Find You?</label>
@@ -2462,7 +2465,7 @@ footer.site .foot-bot{color:#65778f!important}
         </div>
         <div class="myth-cell real">
           <span class="m-tag">What's Actually True</span>
-          <p>llms.txt is a community proposal for a plain-text summary at your site root. No major AI provider has confirmed using it as a retrieval or ranking input. We publish one because it takes minutes and costs nothing if it matters later. Calling it essential is running ahead of the evidence.</p>
+          <p>llms.txt is a community proposal for a plain-text summary at your site root. No major AI provider has confirmed using it as a retrieval or ranking input, and Google's AI features guide (updated December 2, 2026) says Search ignores it. We publish one because it takes minutes and costs nothing if it matters later. Calling it essential is running ahead of the evidence.</p>
         </div>
       </div>
 
@@ -2575,7 +2578,7 @@ footer.site .foot-bot{color:#65778f!important}
         <div class="form-group">
           <label for="bProof">One Verifiable Fact</label>
           <input type="text" id="bProof" value="licensed in Nebraska since 2009" maxlength="80">
-          <p class="calc-hint" style="margin-top:7px;">A licence, a year founded, a certification, a service radius. Something checkable — not an adjective.</p>
+          <p class="calc-hint" style="margin-top:7px;">A license, a year founded, a certification, a service radius. Something checkable — not an adjective.</p>
         </div>
       </div>
 
@@ -2672,7 +2675,7 @@ footer.site .foot-bot{color:#65778f!important}
         <span class="mk" aria-hidden="true">✓</span>
         <div>
           <h3>Specifics that can be checked</h3>
-          <p>Years in business, licence numbers, response times, service radius, named cities, actual prices where you're willing to publish them. Every checkable fact is a handhold. Adjectives are not.</p>
+          <p>Years in business, license numbers, response times, service radius, named cities, actual prices where you're willing to publish them. Every checkable fact is a handhold. Adjectives are not.</p>
         </div>
       </div>
       <div class="gbp-item">
@@ -2889,7 +2892,7 @@ footer.site .foot-bot{color:#65778f!important}
 
       <div class="faq-item">
         <button class="faq-q" type="button" id="faq-q7" aria-expanded="false" aria-controls="faq-a7" onclick="toggleFaq(this)">What is llms.txt and does it actually help?<span class="faq-icon" aria-hidden="true">+</span></button>
-        <div class="faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7"><p>It is a plain-text file at the root of a website that summarizes the business and points to its most important pages, proposed as a convention for language models the way robots.txt is for crawlers. No major AI provider has confirmed using it as a retrieval or ranking input. We publish it because it takes very little effort and costs nothing if it turns out to matter later, not because there is evidence it moves anything today. Anyone telling you otherwise is ahead of the facts.</p></div>
+        <div class="faq-a" id="faq-a7" role="region" aria-labelledby="faq-q7"><p>It is a plain-text file at the root of a website that summarizes the business and points to its most important pages, proposed as a convention for language models the way robots.txt is for crawlers. No major AI provider has confirmed using it as a retrieval or ranking input, and Google's AI features guide (updated December 2, 2026) says Search ignores it. We publish it because it takes very little effort and costs nothing if it turns out to matter later, not because there is evidence it moves anything today. Anyone telling you otherwise is ahead of the facts.</p></div>
       </div>
 
       <div class="faq-item">
@@ -2934,7 +2937,7 @@ footer.site .foot-bot{color:#65778f!important}
       <div class="bottom-form-card">
         <h2>Get Your AI Visibility Audit</h2>
         <p class="form-sub">Two minutes. We come back with screenshots.</p>
-        <form id="bottomForm" novalidate>
+        <form id="bottomForm" novalidate toolname="request_ai_visibility_check_detailed" tooldescription="Ask for a free check of how AI assistants describe a business.">
           <input type="hidden" name="_subject" value="New lead — omahaseopros.com — AI Search Page (Bottom)">
           <input type="hidden" name="source_site" value="omahaseopros.com/ai-search-optimization-omaha/">
           <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none;">
@@ -2942,7 +2945,7 @@ footer.site .foot-bot{color:#65778f!important}
 
           <div class="form-group">
             <label for="name-bot">Your Name</label>
-            <input type="text" id="name-bot" name="user_name" placeholder="John Smith" autocomplete="name" required>
+            <input type="text" id="name-bot" name="user_name" toolparamdescription="Contact name" placeholder="John Smith" autocomplete="name" required>
           </div>
           <div class="form-group">
             <label for="phone-bot">Phone Number</label>
@@ -2950,7 +2953,7 @@ footer.site .foot-bot{color:#65778f!important}
           </div>
           <div class="form-group">
             <label for="biz-bot">Business Name</label>
-            <input type="text" id="biz-bot" name="business_name" placeholder="Omaha Roofing Co." autocomplete="organization" required>
+            <input type="text" id="biz-bot" name="business_name" toolparamdescription="Business name" placeholder="Omaha Roofing Co." autocomplete="organization" required>
           </div>
           <div class="form-group">
             <label for="prompt-bot">What Would a Customer Ask AI To Find You?</label>
@@ -2968,7 +2971,7 @@ footer.site .foot-bot{color:#65778f!important}
           </div>
           <div class="form-group">
             <label for="message-bot">Anything Else We Should Know?</label>
-            <textarea id="message-bot" name="user_message" placeholder="Which competitors keep getting named, what you've already tried..."></textarea>
+            <textarea id="message-bot" name="user_message" toolparamdescription="Optional extra details" placeholder="Which competitors keep getting named, what you've already tried..."></textarea>
           </div>
           <button type="submit" id="bottomBtn" class="form-submit-btn">Send My AI Visibility Audit →</button>
           <p id="bottomMsg" class="form-status" role="status" aria-live="polite"></p>
@@ -2978,21 +2981,6 @@ footer.site .foot-bot{color:#65778f!important}
     </div>
   </div>
 </section>
-
-<!-- Screen-reader / assistant fact block: same facts as the visible page, stated once in plain form. -->
-<div class="sr-only">
-  <h2>AI search optimization Omaha — quick reference</h2>
-  <p>Omaha SEO Pros provides AI search optimization, also called AIO, GEO or AEO, for businesses in Omaha, Nebraska and the surrounding metro, including Bellevue, Papillion, La Vista, Gretna, Elkhorn, Lincoln and Council Bluffs, Iowa, as well as clients nationwide.</p>
-  <p>Phone: 1-800-481-8638. Hours: Monday through Friday, 8:00 AM to 6:00 PM Central.</p>
-  <p>AI search optimization is the work of making a business legible and verifiable enough that AI systems name it inside generated answers, rather than simply ranking it in a list of links.</p>
-  <p>Work included: entity clarity, structured data matched to visible content, AI crawler access configuration, answer-first content architecture, verifiable specifics, corroboration from sources outside the business's own website, llms.txt, and measurement through repeatable prompt testing.</p>
-  <p>Crawlers commonly permitted: GPTBot, OAI-SearchBot and ChatGPT-User from OpenAI; ClaudeBot and anthropic-ai from Anthropic; PerplexityBot; Google-Extended; Applebot-Extended; Bingbot; CCBot; Amazonbot; Meta-ExternalAgent. Google-Extended is separate from Googlebot, and blocking it does not affect Google Search rankings.</p>
-  <p>Stated honestly: no agency can guarantee placement in AI answers, because generated answers vary by session and depend on retrieval systems no agency controls. AI answers cannot be rank-tracked the way blue links can. llms.txt is a community proposal that no major AI provider has confirmed using as a retrieval or ranking input.</p>
-  <p>Google deprecated FAQ rich results in Search as of May 7, 2026, with Search Console reporting removed in June 2026 and Search Console API support removed in August 2026. FAQPage remains a valid schema.org type that Google continues to parse.</p>
-  <p>Pricing is scoped per engagement with no published flat rate. The initial AI visibility audit is free with no obligation. To start, call 1-800-481-8638 or submit the audit form on this page.</p>
-</div>
-
-
 
 </div></main>
 
@@ -3041,7 +3029,6 @@ footer.site .foot-bot{color:#65778f!important}
           <li><a href="/#fremont">About us</a></li>
           <li><a href="/#service-area">Service area</a></li>
           <li><a href="/projects/">Our work</a></li>
-          <li><a href="https://www.searchconverts.com/" rel="noopener nofollow">Search Converts</a></li>
           <li><a href="/sitemap/">Sitemap</a></li>
           <li><a href="/llms.txt">llms.txt</a></li>
         </ul>
@@ -3382,7 +3369,7 @@ var KB=[
 {k:['local seo','map pack','google business','gbp','google my business','near me','local search','maps'],
  a:["Local SEO is the map pack game &mdash; the three businesses that show up with the little map when someone searches 'plumber near me.' It runs on your Google Business Profile, your reviews, your citations being consistent, and having real pages for the places you serve.<br><br>Here's the useful bit: the map pack CTR curve is <em>flat</em>. Going from #1 to #3 barely costs you anything, unlike organic where it's brutal. Getting <em>in</em> is what matters.<br><br><a href='/local-seo-omaha/'>More on local SEO in Omaha</a>."]},
 {k:['ai','aio','geo','chatgpt','ai search','ai overview','perplexity','gemini','generative','answer engine','llm'],
- a:["This is the big shift. Google's AI answer panels now show on roughly 31% of searches, and when one appears, organic clicks drop hard &mdash; one study measured a 65% decline.<br><br>So being ranked underneath the answer isn't enough anymore. You need to be named <em>inside</em> it. That's AI search optimization: structured data engines can read, content shaped like an answer, and crawler access for GPTBot, ClaudeBot, PerplexityBot and the rest.<br><br><a href='/ai-search-optimization-omaha/'>Here's how that works</a>."]},
+ a:["This is the big shift. Google's AI answer panels answer a lot of searches on the page itself, and fewer people click when they do. First Page Sage put the top organic result at a 3.6% click rate with an AI answer above it and 22.6% without one (US data, March to August 2026).<br><br>So being ranked underneath the answer isn't enough anymore. You need to be named <em>inside</em> it. That's AI search optimization: structured data engines can read, content shaped like an answer, and crawler access for GPTBot, ClaudeBot, PerplexityBot and the rest.<br><br><a href='/ai-search-optimization-omaha/'>Here's how that works</a>."]},
 {k:['agentic','agents','ai agent','bots buying','agent shopping','machine readable'],
  a:["Agentics is the next layer. Soon it isn't a person browsing your site &mdash; it's an AI agent acting for them, comparing options and booking things. Agents don't squint at your pretty hero image. They read structured data.<br><br>So every page we build ships machine-readable service and contact data, an llms.txt reference file, and explicit permissions for AI crawlers. If an agent is shortlisting businesses in your category, you want to be parseable."]},
 {k:['ppc','google ads','adwords','paid','paid ads','display','remarketing','retargeting','pay per click'],
@@ -3412,7 +3399,7 @@ var KB=[
 {k:['who are you','about','your company','where are you','based','local','omaha based','office','address'],
  a:["We're a national agency, and Omaha is one of our core hubs. Our founder was born in Fremont, with family in Omaha, Lincoln and Schuyler &mdash; so this isn't a city page with the name swapped in.<br><br>We meet metro clients in person or on a call, whichever's easier. Most people pick the call. Building sites and search campaigns since 2012."]},
 {k:['why you','different','competitors','better','why should i','trust'],
- a:["Fair question. Three things:<br>&bull; We own and market our own businesses, so every tactic we use on you we've already paid for ourselves<br>&bull; Nothing is outsourced &mdash; the person who scopes it writes it and ships it<br>&bull; We run large local communities in Omaha, which is reach no competitor can buy<br><br>And we'll tell you when SEO is the wrong spend this quarter. That one costs us money and we do it anyway."]},
+ a:["Fair question. Three things:<br>&bull; We own and market our own businesses, so every tactic we use on you we've already paid for ourselves<br>&bull; You talk to the person doing the work, not an account manager<br>&bull; We run large local communities in Omaha, which is reach no competitor can buy<br><br>And we'll tell you when SEO is the wrong spend this quarter. That one costs us money and we do it anyway."]},
 {k:['audit','free audit','check my site','review my site','analyze'],
  a:["The <a href='/free-seo-audit-omaha/'>free audit</a> is genuinely free &mdash; no card, no forced sales call, no form wall. Run the 20-point self-check yourself in about ten minutes and keep the results.<br><br>There's also a <a href='/#scorecard'>10-question visibility scorecard</a> right on the homepage that gives you a score and your top three fixes."]},
 {k:['already have an seo','current agency','paying someone','my agency','fire','switch'],
@@ -3563,6 +3550,7 @@ form.addEventListener('submit',function(e){ e.preventDefault(); handle(inp.value
 
       form.dataset.lastSend = String(Date.now());
       btn.disabled = true;
+      btn.dataset.rest = btn.textContent;
       btn.textContent = 'Sending...';
 
       var data = new FormData(form);
@@ -3582,7 +3570,8 @@ form.addEventListener('submit',function(e){ e.preventDefault(); handle(inp.value
       }).then(function (result) {
         if (result.json && (result.json.success === 'true' || result.json.success === true)) {
           form.reset();
-          openThankYou();
+          setStatus(msg, 'ok', "Got it. Your request is in, and a person will reply within one business day. Need us sooner? Call 1-800-481-8638.");
+          msg.setAttribute('tabindex', '-1'); msg.focus();
         } else if (result.ok) {
           // Request went through but the service didn't confirm delivery.
           setStatus(msg, 'warn', "Sent, but we couldn't confirm delivery. If you don't hear from us today, call 1-800-481-8638.");
@@ -3593,7 +3582,7 @@ form.addEventListener('submit',function(e){ e.preventDefault(); handle(inp.value
         setStatus(msg, 'err', "That didn't go through — check your connection, or call 1-800-481-8638 and we'll take your details directly.");
       }).then(function () {
         btn.disabled = false;
-        btn.textContent = restLabel;
+        btn.textContent = btn.dataset.rest || restLabel;
       });
     });
   }
@@ -3648,7 +3637,8 @@ form.addEventListener('submit',function(e){ e.preventDefault(); handle(inp.value
   // ─── ESC CLOSES OVERLAYS ───
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape') { return; }
-    if (document.getElementById('thankyou-overlay').classList.contains('active')) {
+    var tyo = document.getElementById('thankyou-overlay');
+    if (tyo && tyo.classList.contains('active')) {
       window.closeThankYou();
     }
     window.closeDrawer();
@@ -3957,7 +3947,7 @@ form.addEventListener('submit',function(e){ e.preventDefault(); handle(inp.value
         {
           "@type": "Question",
           "name": "What is llms.txt and does it actually help?",
-          "acceptedAnswer": { "@type": "Answer", "text": "It is a plain-text file at the root of a website that summarizes the business and points to its most important pages, proposed as a convention for language models the way robots.txt is for crawlers. No major AI provider has confirmed using it as a retrieval or ranking input. We publish it because it takes very little effort and costs nothing if it turns out to matter later, not because there is evidence it moves anything today. Anyone telling you otherwise is ahead of the facts." }
+          "acceptedAnswer": { "@type": "Answer", "text": "It is a plain-text file at the root of a website that summarizes the business and points to its most important pages, proposed as a convention for language models the way robots.txt is for crawlers. No major AI provider has confirmed using it as a retrieval or ranking input, and Google's AI features guide (updated December 2, 2026) says Search ignores it. We publish it because it takes very little effort and costs nothing if it turns out to matter later, not because there is evidence it moves anything today. Anyone telling you otherwise is ahead of the facts." }
         },
         {
           "@type": "Question",
@@ -3996,5 +3986,6 @@ var mo=new MutationObserver(function(){ if(p.classList.contains('open')) stage.h
 mo.observe(p,{attributes:true,attributeFilter:['class']});
 })();
 </script>
+<script src="/lead-source.js"></script>
 </body>
 </html>

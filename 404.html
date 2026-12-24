@@ -2002,6 +2002,7 @@ footer .phone-link:hover { color: var(--red) !important; }
 <style>p a:not([class]):not(nav a),li a:not([class]):not(nav a):not(header a):not(footer a):not(:only-child),main li a:not([class]):not(nav a){text-decoration:underline}</style>
 <style>img.foot-logo{object-fit:contain}</style>
 <script src="/lead-send.js" defer></script>
+<noscript><style>.rv,.reveal,.lgc .reveal{opacity:1!important;transform:none!important}</style></noscript>
 </head>
 <body>
 
@@ -2148,13 +2149,6 @@ footer .phone-link:hover { color: var(--red) !important; }
       </div>
     </div>
 
-    <p class="footer-network">
-      Omaha SEO Pros is part of the Search Converts agency network. Our sister agency
-      <a href="https://eyetoad.com/" rel="noopener nofollow">Eye To Ad Media</a> handles Denver SEO for Colorado businesses, and our
-      <a href="https://www.searchconverts.com/" rel="noopener nofollow">Search Converts</a> web design team builds and maintains sites across both markets.
-      Same conversion-first playbook, different metro.
-    </p>
-
     <div class="footer-bottom">
       <p>© 2026 Omaha SEO Pros. All rights reserved. | <a href="/sitemap/">Sitemap</a> | <a href="/sitemap.xml">XML Sitemap</a> | <a href="/llms.txt">llms.txt</a></p>
       <p>Powered by <a href="https://eyetoad.com" target="_blank" rel="noopener nofollow">EyeToAd.com</a></p>
@@ -2248,6 +2242,7 @@ footer .phone-link:hover { color: var(--red) !important; }
 
       form.dataset.lastSend = String(Date.now());
       btn.disabled = true;
+      btn.dataset.rest = btn.textContent;
       btn.textContent = 'Sending...';
 
       var data = new FormData(form);
@@ -2278,7 +2273,7 @@ footer .phone-link:hover { color: var(--red) !important; }
         setStatus(msg, 'err', "That didn't go through — check your connection, or call 1-800-481-8638 and we'll take your details directly.");
       }).then(function () {
         btn.disabled = false;
-        btn.textContent = restLabel;
+        btn.textContent = btn.dataset.rest || restLabel;
       });
     });
   }
@@ -2429,5 +2424,6 @@ footer .phone-link:hover { color: var(--red) !important; }
 })();
 </script>
 
+<script src="/lead-source.js"></script>
 </body>
 </html>

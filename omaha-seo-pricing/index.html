@@ -2148,6 +2148,8 @@ footer.site .foot-bot{color:#65778f!important}
 <style>img.foot-logo{object-fit:contain}</style>
 <style>.lgc .p-sec p#sbNote{color:#8f877b}</style>
 <script src="/lead-send.js" defer></script>
+<noscript><style>.rv,.reveal,.lgc .reveal{opacity:1!important;transform:none!important}</style></noscript>
+<style>@media(max-width:760px){header.site .wrap,header.site>div{padding-left:14px!important;padding-right:14px!important}}</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -2231,7 +2233,7 @@ footer.site .foot-bot{color:#65778f!important}
       <div class="quote-card" id="top-form">
         <h2>Get a Real Number</h2>
         <p class="form-sub">Scoped against your actual competitors. No packages.</p>
-        <form id="heroForm" novalidate>
+        <form id="heroForm" novalidate toolname="request_seo_quote" tooldescription="Ask for a scoped SEO quote for an Omaha area business.">
           <input type="hidden" name="_subject" value="New lead — omahaseopros.com — Pricing Page">
           <input type="hidden" name="source_site" value="omahaseopros.com/omaha-seo-pricing/">
           <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none;">
@@ -2239,7 +2241,7 @@ footer.site .foot-bot{color:#65778f!important}
 
           <div class="form-group">
             <label for="name-top">Your Name</label>
-            <input type="text" id="name-top" name="user_name" placeholder="John Smith" autocomplete="name" required>
+            <input type="text" id="name-top" name="user_name" toolparamdescription="Contact name" placeholder="John Smith" autocomplete="name" required>
           </div>
           <div class="form-group">
             <label for="phone-top">Phone Number</label>
@@ -2247,11 +2249,11 @@ footer.site .foot-bot{color:#65778f!important}
           </div>
           <div class="form-group">
             <label for="biz-top">Business Name</label>
-            <input type="text" id="biz-top" name="business_name" placeholder="Omaha Roofing Co." autocomplete="organization" required>
+            <input type="text" id="biz-top" name="business_name" toolparamdescription="Business name" placeholder="Omaha Roofing Co." autocomplete="organization" required>
           </div>
           <div class="form-group">
             <label for="budget-top">Monthly Range You Had In Mind</label>
-            <select id="budget-top" name="budget_band" required>
+            <select id="budget-top" name="budget_band" toolparamdescription="Monthly budget range in US dollars" required>
               <option value="" disabled selected>Select one...</option>
               <option value="under-500">Under $500 — I need to know if that's realistic</option>
               <option value="500-1000">$500 – $1,000</option>
@@ -2643,7 +2645,7 @@ footer.site .foot-bot{color:#65778f!important}
           <div class="sb-opts" data-group="addons" role="group" aria-label="Included work">
             <button type="button" class="sb-opt" aria-pressed="true" data-val="2" data-label="Local SEO and Google Business Profile"><span class="dot" aria-hidden="true"></span>Local &amp; GBP</button>
             <button type="button" class="sb-opt" aria-pressed="true" data-val="3" data-label="Content written and published monthly"><span class="dot" aria-hidden="true"></span>Content writing</button>
-            <button type="button" class="sb-opt" aria-pressed="false" data-val="2" data-label="AI search optimisation (AIO/GEO)"><span class="dot" aria-hidden="true"></span>AI search (AIO)</button>
+            <button type="button" class="sb-opt" aria-pressed="false" data-val="2" data-label="AI search optimization (AIO/GEO)"><span class="dot" aria-hidden="true"></span>AI search (AIO)</button>
             <button type="button" class="sb-opt" aria-pressed="false" data-val="3" data-label="Link acquisition and digital PR"><span class="dot" aria-hidden="true"></span>Links &amp; PR</button>
             <button type="button" class="sb-opt" aria-pressed="false" data-val="2" data-label="Conversion rate optimisation"><span class="dot" aria-hidden="true"></span>Conversion work</button>
             <button type="button" class="sb-opt" aria-pressed="false" data-val="2" data-label="Call tracking and attribution setup"><span class="dot" aria-hidden="true"></span>Call tracking</button>
@@ -2956,7 +2958,7 @@ footer.site .foot-bot{color:#65778f!important}
       <div class="bottom-form-card">
         <h2>Get Your Scope &amp; Price</h2>
         <p class="form-sub">Two minutes. A real number back, not a brochure.</p>
-        <form id="bottomForm" novalidate>
+        <form id="bottomForm" novalidate toolname="request_seo_quote_detailed" tooldescription="Ask for a scoped SEO quote for an Omaha area business.">
           <input type="hidden" name="_subject" value="New lead — omahaseopros.com — Pricing Page (Bottom)">
           <input type="hidden" name="source_site" value="omahaseopros.com/omaha-seo-pricing/">
           <input type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true" style="display:none;">
@@ -2964,7 +2966,7 @@ footer.site .foot-bot{color:#65778f!important}
 
           <div class="form-group">
             <label for="name-bot">Your Name</label>
-            <input type="text" id="name-bot" name="user_name" placeholder="John Smith" autocomplete="name" required>
+            <input type="text" id="name-bot" name="user_name" toolparamdescription="Contact name" placeholder="John Smith" autocomplete="name" required>
           </div>
           <div class="form-group">
             <label for="phone-bot">Phone Number</label>
@@ -2972,15 +2974,15 @@ footer.site .foot-bot{color:#65778f!important}
           </div>
           <div class="form-group">
             <label for="biz-bot">Business Name</label>
-            <input type="text" id="biz-bot" name="business_name" placeholder="Omaha Roofing Co." autocomplete="organization" required>
+            <input type="text" id="biz-bot" name="business_name" toolparamdescription="Business name" placeholder="Omaha Roofing Co." autocomplete="organization" required>
           </div>
           <div class="form-group">
             <label for="site-bot">Website</label>
-            <input type="text" id="site-bot" name="current_website" placeholder="yourbusiness.com — or leave blank">
+            <input type="text" id="site-bot" name="current_website" toolparamdescription="Current website address, or blank" placeholder="yourbusiness.com — or leave blank">
           </div>
           <div class="form-group">
             <label for="budget-bot">Monthly Range You Had In Mind</label>
-            <select id="budget-bot" name="budget_band" required>
+            <select id="budget-bot" name="budget_band" toolparamdescription="Monthly budget range in US dollars" required>
               <option value="" disabled selected>Select one...</option>
               <option value="under-500">Under $500 — tell me if that's realistic</option>
               <option value="500-1000">$500 – $1,000</option>
@@ -2992,7 +2994,7 @@ footer.site .foot-bot{color:#65778f!important}
           </div>
           <div class="form-group">
             <label for="message-bot">Paste Your Scope Brief Here (Optional)</label>
-            <textarea id="message-bot" name="user_message" placeholder="Copy the scope brief from the tool above and paste it here — we'll quote against exactly that."></textarea>
+            <textarea id="message-bot" name="user_message" toolparamdescription="Optional extra details" placeholder="Copy the scope brief from the tool above and paste it here — we'll quote against exactly that."></textarea>
           </div>
           <button type="submit" id="bottomBtn" class="form-submit-btn">Send Me a Real Quote →</button>
           <p id="bottomMsg" class="form-status" role="status" aria-live="polite"></p>
@@ -3002,21 +3004,6 @@ footer.site .foot-bot{color:#65778f!important}
     </div>
   </div>
 </section>
-
-<!-- Screen-reader / assistant fact block: same facts as the visible page, stated once in plain form. -->
-<div class="sr-only">
-  <h2>Omaha SEO pricing — quick reference</h2>
-  <p>Omaha SEO Pros provides SEO for businesses in Omaha, Nebraska and the surrounding metro, including Bellevue, Papillion, La Vista, Gretna, Elkhorn, Lincoln and Council Bluffs, Iowa, as well as clients nationwide. Phone: 1-800-481-8638. Hours: Monday through Friday, 8:00 AM to 6:00 PM Central.</p>
-  <p>Omaha SEO Pros does not publish a flat rate. Price is scoped per engagement based on page count, competitive difficulty, current website condition, number of markets targeted, and whether content is written by the agency or supplied by the client. The initial audit, competitor analysis, written 90-day scope and quote are provided free with no obligation.</p>
-  <p>Published market figures cited on this page, each attributed to a named source: Ahrefs polled 439 SEO providers and reported an average monthly cost of $2,917, with agencies averaging $3,209, consultants $3,250 and freelancers $1,348; the most common band was $501 to $2,000 covering 42.8% of respondents, and 78.2% bill on a monthly retainer, with an average hourly rate of $111.</p>
-  <p>SE Ranking surveyed 260 agencies, 94% of whom serve small or local businesses, and found 64% price retainers under $1,000 per month while only 15% charge above $2,000. Clutch, drawing on more than 65,000 SEO company listings, reports an average monthly cost of $3,199 and an average one-off project of $37,158.</p>
-  <p>GoodFirms surveyed 300 or more agencies across 20 or more countries in April and May 2026, finding 48% operate in the $1,500 to $5,000 monthly tier and 43.3% charge under $1,500; among the 54.3% who raised prices in 2025 to 2026, 37% cited GEO and AEO services, often charged separately at $900 or more per month.</p>
-  <p>Backlinko's panel of 1,200 business owners found the average US small business spends $497.16 per month on SEO, and that clients spending under $500 per month were 75% more likely to be dissatisfied. Focus Digital's 2026 retention analysis found retainer client lifespans average 56 months versus 24 months for project clients.</p>
-  <p>Four pricing models are used in the industry: monthly retainer, one-off project, hourly, and performance-based. Performance-based pricing is described on this page as carrying misaligned incentives, because ranking bonuses reward the keywords that are cheapest to move rather than the ones that produce revenue.</p>
-  <p>Typical timeline: measurable movement in 60 to 90 days, meaningful lead growth in 4 to 6 months, with a recommended minimum commitment of six months. To start, call 1-800-481-8638 or submit the quote form on this page.</p>
-</div>
-
-
 
 </div></main>
 
@@ -3065,7 +3052,6 @@ footer.site .foot-bot{color:#65778f!important}
           <li><a href="/#fremont">About us</a></li>
           <li><a href="/#service-area">Service area</a></li>
           <li><a href="/projects/">Our work</a></li>
-          <li><a href="https://www.searchconverts.com/" rel="noopener nofollow">Search Converts</a></li>
           <li><a href="/sitemap/">Sitemap</a></li>
           <li><a href="/llms.txt">llms.txt</a></li>
         </ul>
@@ -3406,7 +3392,7 @@ var KB=[
 {k:['local seo','map pack','google business','gbp','google my business','near me','local search','maps'],
  a:["Local SEO is the map pack game &mdash; the three businesses that show up with the little map when someone searches 'plumber near me.' It runs on your Google Business Profile, your reviews, your citations being consistent, and having real pages for the places you serve.<br><br>Here's the useful bit: the map pack CTR curve is <em>flat</em>. Going from #1 to #3 barely costs you anything, unlike organic where it's brutal. Getting <em>in</em> is what matters.<br><br><a href='/local-seo-omaha/'>More on local SEO in Omaha</a>."]},
 {k:['ai','aio','geo','chatgpt','ai search','ai overview','perplexity','gemini','generative','answer engine','llm'],
- a:["This is the big shift. Google's AI answer panels now show on roughly 31% of searches, and when one appears, organic clicks drop hard &mdash; one study measured a 65% decline.<br><br>So being ranked underneath the answer isn't enough anymore. You need to be named <em>inside</em> it. That's AI search optimization: structured data engines can read, content shaped like an answer, and crawler access for GPTBot, ClaudeBot, PerplexityBot and the rest.<br><br><a href='/ai-search-optimization-omaha/'>Here's how that works</a>."]},
+ a:["This is the big shift. Google's AI answer panels answer a lot of searches on the page itself, and fewer people click when they do. First Page Sage put the top organic result at a 3.6% click rate with an AI answer above it and 22.6% without one (US data, March to August 2026).<br><br>So being ranked underneath the answer isn't enough anymore. You need to be named <em>inside</em> it. That's AI search optimization: structured data engines can read, content shaped like an answer, and crawler access for GPTBot, ClaudeBot, PerplexityBot and the rest.<br><br><a href='/ai-search-optimization-omaha/'>Here's how that works</a>."]},
 {k:['agentic','agents','ai agent','bots buying','agent shopping','machine readable'],
  a:["Agentics is the next layer. Soon it isn't a person browsing your site &mdash; it's an AI agent acting for them, comparing options and booking things. Agents don't squint at your pretty hero image. They read structured data.<br><br>So every page we build ships machine-readable service and contact data, an llms.txt reference file, and explicit permissions for AI crawlers. If an agent is shortlisting businesses in your category, you want to be parseable."]},
 {k:['ppc','google ads','adwords','paid','paid ads','display','remarketing','retargeting','pay per click'],
@@ -3436,7 +3422,7 @@ var KB=[
 {k:['who are you','about','your company','where are you','based','local','omaha based','office','address'],
  a:["We're a national agency, and Omaha is one of our core hubs. Our founder was born in Fremont, with family in Omaha, Lincoln and Schuyler &mdash; so this isn't a city page with the name swapped in.<br><br>We meet metro clients in person or on a call, whichever's easier. Most people pick the call. Building sites and search campaigns since 2012."]},
 {k:['why you','different','competitors','better','why should i','trust'],
- a:["Fair question. Three things:<br>&bull; We own and market our own businesses, so every tactic we use on you we've already paid for ourselves<br>&bull; Nothing is outsourced &mdash; the person who scopes it writes it and ships it<br>&bull; We run large local communities in Omaha, which is reach no competitor can buy<br><br>And we'll tell you when SEO is the wrong spend this quarter. That one costs us money and we do it anyway."]},
+ a:["Fair question. Three things:<br>&bull; We own and market our own businesses, so every tactic we use on you we've already paid for ourselves<br>&bull; You talk to the person doing the work, not an account manager<br>&bull; We run large local communities in Omaha, which is reach no competitor can buy<br><br>And we'll tell you when SEO is the wrong spend this quarter. That one costs us money and we do it anyway."]},
 {k:['audit','free audit','check my site','review my site','analyze'],
  a:["The <a href='/free-seo-audit-omaha/'>free audit</a> is genuinely free &mdash; no card, no forced sales call, no form wall. Run the 20-point self-check yourself in about ten minutes and keep the results.<br><br>There's also a <a href='/#scorecard'>10-question visibility scorecard</a> right on the homepage that gives you a score and your top three fixes."]},
 {k:['already have an seo','current agency','paying someone','my agency','fire','switch'],
@@ -3587,6 +3573,7 @@ form.addEventListener('submit',function(e){ e.preventDefault(); handle(inp.value
 
       form.dataset.lastSend = String(Date.now());
       btn.disabled = true;
+      btn.dataset.rest = btn.textContent;
       btn.textContent = 'Sending...';
 
       var data = new FormData(form);
@@ -3606,7 +3593,8 @@ form.addEventListener('submit',function(e){ e.preventDefault(); handle(inp.value
       }).then(function (result) {
         if (result.json && (result.json.success === 'true' || result.json.success === true)) {
           form.reset();
-          openThankYou();
+          setStatus(msg, 'ok', "Got it. Your request is in, and a person will reply within one business day. Need us sooner? Call 1-800-481-8638.");
+          msg.setAttribute('tabindex', '-1'); msg.focus();
         } else if (result.ok) {
           // Request went through but the service didn't confirm delivery.
           setStatus(msg, 'warn', "Sent, but we couldn't confirm delivery. If you don't hear from us today, call 1-800-481-8638.");
@@ -3617,7 +3605,7 @@ form.addEventListener('submit',function(e){ e.preventDefault(); handle(inp.value
         setStatus(msg, 'err', "That didn't go through — check your connection, or call 1-800-481-8638 and we'll take your details directly.");
       }).then(function () {
         btn.disabled = false;
-        btn.textContent = restLabel;
+        btn.textContent = btn.dataset.rest || restLabel;
       });
     });
   }
@@ -3672,7 +3660,8 @@ form.addEventListener('submit',function(e){ e.preventDefault(); handle(inp.value
   // ─── ESC CLOSES OVERLAYS ───
   document.addEventListener('keydown', function (e) {
     if (e.key !== 'Escape') { return; }
-    if (document.getElementById('thankyou-overlay').classList.contains('active')) {
+    var tyo = document.getElementById('thankyou-overlay');
+    if (tyo && tyo.classList.contains('active')) {
       window.closeThankYou();
     }
     window.closeDrawer();
@@ -4055,5 +4044,6 @@ var mo=new MutationObserver(function(){ if(p.classList.contains('open')) stage.h
 mo.observe(p,{attributes:true,attributeFilter:['class']});
 })();
 </script>
+<script src="/lead-source.js"></script>
 </body>
 </html>

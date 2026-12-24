@@ -18,7 +18,7 @@
   Bennington, Springfield, Waterloo, Valley, Fort Calhoun, Plattsmouth, Fremont,
   Blair, Ashland, Wahoo and Lincoln in Nebraska; Council Bluffs, Carter Lake and
   Glenwood in Iowa; plus clients nationwide
-- Part of the Search Converts agency network, alongside eyetoad.com (Denver SEO)
+- Published by Eye To Ad Media
 
 ## Services
 
@@ -55,6 +55,8 @@
   Anyone offering such a guarantee is promising something they do not control.
 - AI answer placement cannot be rank-tracked the way blue links can. Any
   precise "AI position" figure is a sampled estimate presented as a measurement.
+- Google's guide to AI features in Search (updated December 2, 2026) says those
+  features run on its core ranking systems and that Search ignores llms.txt.
 - Google states that no special schema.org markup is required for AI Overviews
   or AI Mode, and that structured data should match visible page content.
 - Google deprecated FAQ rich results in Search as of 7 May 2026. FAQPage remains
@@ -93,6 +95,9 @@
   SEO for roofing, HVAC, plumbing, remodeling and other trades in the Omaha
   metro: seasonal demand, Nebraska and Iowa contractor registration as trust
   signals, service and service-area pages, AI assistants, and lead handling.
+- [Council Bluffs SEO](https://omahaseopros.com/council-bluffs-seo/): local search for
+  Iowa-side businesses and Omaha companies that work across the state line:
+  profile setup, registration, one real Council Bluffs page and lead tracking by state.
 - [Lincoln NE SEO](https://omahaseopros.com/lincoln-ne-seo/): local SEO for
   Lincoln and Lancaster County businesses, how Lincoln searches, the Haymarket
   and downtown, and one website versus two for Omaha-and-Lincoln businesses.
@@ -102,18 +107,24 @@
   resources.
 - [Contact](https://omahaseopros.com/contact/): phone, hours, response times and
   a routed contact form.
-- [Blog](https://omahaseopros.com/blog/): six practical guides, filterable by
+- [Blog](https://omahaseopros.com/blog/): practical guides, filterable by
   category, plus an index of every free tool on the site.
 
 ## Articles
 
-All published 21 August 2026. Every figure in them is attributed to a named
+Most were published August 21, 2026, and updated as facts change. Every figure in them is attributed to a named
 study with its sample size. No client results or case study figures appear.
 
 - [Why Did My Google Rankings Drop?](https://omahaseopros.com/blog/why-did-my-google-rankings-drop/)
   (Strategy): three confirmed reporting artifacts that make healthy sites look
-  damaged, the confirmed Google update timeline from August 2024 to May 2026,
+  damaged, the confirmed Google update timeline from March 2024 to December 2026,
   and how to identify which pages lost traffic. Free drop date checker.
+- [Google's AI Calls Skip Nebraska](https://omahaseopros.com/blog/google-ai-calls-nebraska/)
+  (Local SEO, December 24, 2026): Google's help page lists Nebraska among five states
+  where automated calls for customers are not available; Iowa is not on that list.
+  Includes a price and availability writer.
+- [Do You Actually Own Your Website?](https://omahaseopros.com/blog/do-i-own-my-website/)
+  (Strategy, December 24, 2026): 12-point access check that writes a vendor email.
 - [How To Appear In Google AI Overviews](https://omahaseopros.com/blog/how-to-appear-in-google-ai-overviews/)
   (AI Search): Ahrefs found the overlap between Google top-10 ranking and AI
   Overview citation fell from 76% to 38% in a year. Covers correlation data
@@ -138,7 +149,8 @@ study with its sample size. No client results or case study figures appear.
 
 ## Free tools
 
-Fourteen browser-based tools, no signup or email required: Visibility Scorecard,
+Browser-based tools, no signup or email required: River Check, Price And
+Availability Writer, 12-Point Access Check, Visibility Scorecard,
 20-Point Self-Audit, Review Gap Calculator, City Page Planner, Answer Block
 Builder, Website Leak Calculator, Scope Builder, Agency Scorecard, Drop Date
 Checker, Quotability Grader, Progress Checker, Crossover Calculator, Profile
