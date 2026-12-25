@@ -1,0 +1,49 @@
+/* Home page hero: the corn maze. Scene, drag control and layout. */
+.hero.maze{padding:0;background:#ecd9ae;color:var(--ink);height:clamp(500px,calc(100svh - var(--hdr,152px)),860px);overflow:hidden;isolation:isolate}
+.hero.maze::after{display:none}
+.maze-stage,.maze-stage picture,.maze-stage img,.maze-stage canvas{position:absolute;inset:0;width:100%;height:100%;display:block;max-width:none}
+.maze-stage{--px:50%;--py:70%;touch-action:pan-y;cursor:grab;-webkit-user-select:none;user-select:none}
+.maze-stage.held{cursor:grabbing}
+.maze-stage img{object-fit:cover;object-position:var(--px) var(--py)}
+.maze-stage canvas{opacity:0;transition:opacity .35s}
+.maze-stage.live canvas{opacity:1}
+.maze-haze{position:absolute;inset:0;pointer-events:none;background:linear-gradient(90deg,rgba(255,244,218,.97) 0,rgba(255,243,215,.93) 26%,rgba(255,240,208,.62) 43%,rgba(255,238,204,0) 60%)}
+.hero.maze .maze-copy{position:relative;z-index:3;height:100%;display:flex;flex-direction:column;justify-content:center;pointer-events:none}
+.hero.maze .maze-copy a{pointer-events:auto}
+.hero.maze h1{color:var(--ink);font-size:clamp(2.5rem,5.3vw,5.1rem);line-height:1.0;letter-spacing:-.045em;margin:0 0 .32em;max-width:11.5ch}
+.hero.maze h1 span{display:block;white-space:nowrap}
+.hero.maze h1 .hl{color:#B3261E}
+.hero.maze .hero-sub{color:#1B3350;font-weight:600;font-size:clamp(1.05rem,1.55vw,1.36rem);line-height:1.4;margin:0 0 26px;max-width:27ch}
+.hero.maze .hero-actions{margin:0;gap:12px}
+.hero.maze .btn{min-height:54px;padding:15px 26px}
+.hero.maze .btn-call{background:#fff;color:var(--ink);border-color:var(--ink)}
+.hero.maze .btn-call:hover{background:var(--ink);color:#fff}
+.maze-tag{position:absolute;left:0;top:0;z-index:2;pointer-events:none;font-size:.82rem;font-weight:800;line-height:1.15;padding:6px 10px;border-radius:5px;white-space:nowrap;opacity:0;transition:opacity .4s;box-shadow:0 3px 12px rgba(40,25,5,.28)}
+.maze-tag::after{content:"";position:absolute;left:50%;top:100%;margin-left:-6px;border:6px solid transparent;border-bottom:0;border-top-color:inherit}
+.maze-tag.them{background:#fff;color:#3c4654;border-color:#fff}
+.maze-tag.you{background:#B3261E;color:#fff;border-color:#B3261E}
+.live .maze-tag{opacity:1}
+.maze-pull{position:absolute;left:0;top:0;z-index:4;width:58px;height:58px;margin:-29px 0 0 -29px;border:3px solid #fff;border-radius:12px;background:var(--ink);color:#fff;padding:0;display:grid;place-items:center;cursor:grab;touch-action:none;box-shadow:0 8px 22px rgba(20,15,0,.42);opacity:0;transition:opacity .4s}
+.live .maze-pull{opacity:1}
+.maze-pull svg{width:30px;height:30px}
+.maze-pull:focus-visible{outline:3px solid #fff;outline-offset:3px}
+.maze-pull .say{position:absolute;left:50%;top:calc(100% + 8px);transform:translateX(-50%);white-space:nowrap;background:var(--ink);color:#fff;font:800 .86rem/1.1 var(--sans);padding:7px 11px;border-radius:5px;transition:opacity .3s}
+.maze-pull.used .say{opacity:0}
+.maze-note{position:absolute;right:10px;bottom:8px;z-index:3;font-size:.72rem;font-weight:600;color:#fff;background:rgba(18,53,91,.72);padding:3px 7px;border-radius:4px;line-height:1.3}
+@media(max-width:900px){
+  .maze-stage{--px:75%;--py:100%}
+  .hero.maze{height:clamp(500px,calc(100svh - var(--hdr,106px)),900px)}
+  .maze-haze{background:linear-gradient(180deg,rgba(255,244,220,.9) 0,rgba(255,243,216,.8) 26%,rgba(255,240,208,0) 42%)}
+  .hero.maze .maze-copy{justify-content:flex-start;padding-top:18px;padding-bottom:26px}
+  .hero.maze h1{font-size:clamp(2rem,10.2vw,4.4rem);margin-bottom:.24em}
+  .hero.maze .hero-sub{margin:0;max-width:none;font-size:clamp(1rem,4.2vw,1.4rem);line-height:1.3}
+  .hero.maze .hero-actions{margin-top:auto;flex-direction:column;gap:8px}
+  .hero.maze .btn{width:100%;min-height:50px;padding:11px 14px;max-width:520px;align-self:center}
+  .maze-note{bottom:5px;font-size:.66rem}
+  .maze-tag{font-size:.76rem;padding:5px 8px}
+}
+@media(prefers-reduced-motion:reduce){.maze-stage canvas{transition:none}}
+
+/* the phone still is a crop that starts 36% in: same framing before the live scene takes over */
+@media(max-width:640px){.maze-stage img{object-position:44% 100%}}
+@media(min-width:561px) and (max-width:900px){.hero.maze{--hdr:144px}}

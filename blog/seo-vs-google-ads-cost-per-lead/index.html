@@ -2027,12 +2027,12 @@ footer.site a:hover{color:var(--amber)}
 
 
 /* ==== v2 chrome: big logo, big white phone, white footer ==== */
-.brand-logo{height:138px!important;width:auto;display:block;max-width:100%}
-@media(max-width:1340px){.brand-logo{height:112px!important}}
-@media(max-width:1100px){.brand-logo{height:104px!important}}
-@media(max-width:640px){.brand-logo{height:78px!important}}
-.navrow{padding:14px 0;gap:14px}
-.topbar{padding:14px 0;font-size:1rem}
+.brand-logo{height:86px!important;width:auto;display:block;max-width:100%;mix-blend-mode:multiply}
+@media(max-width:1340px){.brand-logo{height:76px!important}}
+@media(max-width:1100px){.brand-logo{height:70px!important}}
+@media(max-width:640px){.brand-logo{height:56px!important}}
+.navrow{padding:7px 0;gap:14px}
+.topbar{padding:7px 0;font-size:1rem}
 .topbar .wrap{gap:14px}
 .topbar .area{font-size:.9rem;color:rgba(255,255,255,.85)}
 .topbar a.tel{
@@ -2043,7 +2043,7 @@ footer.site a:hover{color:var(--amber)}
 }
 .topbar a.tel:hover{color:#FFE071!important;transform:translateY(-1px)}
 .topbar a.tel svg{width:.78em;height:.78em;flex-shrink:0}
-@media(max-width:560px){.topbar .wrap{flex-direction:column;gap:8px}}
+@media(max-width:560px){.topbar .area{display:none}}
 
 footer.site{background:#FFFFFF!important;color:var(--tx-mid)!important;border-top:5px solid transparent;
   border-image:linear-gradient(90deg,var(--coral),var(--amber),var(--lime),var(--teal),var(--blue),var(--violet)) 1}
@@ -2136,6 +2136,8 @@ footer.site .foot-bot{color:#65778f!important}
 <style>.lgc .art-grid>*{min-width:0}</style>
 <style>/* blog light theme */.lgc{background:#FDFAF4;color:#1B3350}.lgc .wk{background:#12355B}.lgc a.btn--red,.lgc .btn--red{color:#fff!important}.lgc .tag-prot,.lgc .mk{color:#12558F!important}.lgc .lc{color:#1B6FB8}</style>
 <style>@media(max-width:760px){header.site .wrap,header.site>div{padding-left:14px!important;padding-right:14px!important}}</style>
+<link rel="stylesheet" href="/plus.css">
+<script src="/plus.js" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -2153,7 +2155,7 @@ footer.site .foot-bot{color:#65778f!important}
 <header class="site" id="siteHeader">
   <div class="wrap navrow">
     <a class="brand" href="/" aria-label="Omaha SEO Pros home">
-      <img class="brand-logo" src="/images/omaha-seo-logo.png" width="560" height="186" alt="Omaha SEO Pros" decoding="async">
+      <img class="brand-logo" src="/images/omaha-seo-logo.webp" width="560" height="186" alt="Omaha SEO Pros" decoding="async">
     </a>
     <button class="burger" id="burger" aria-expanded="false" aria-controls="nav" aria-label="Toggle menu">
       <span></span><span></span><span></span>
@@ -2524,7 +2526,7 @@ footer.site .foot-bot{color:#65778f!important}
     <div class="foot-grid">
       <div>
         <div class="foot-brand">
-          <img src="/images/omaha-seo-logo.png" width="560" height="186" alt="Omaha SEO Pros" class="foot-logo" decoding="async">
+          <img src="/images/omaha-seo-logo.webp" width="560" height="186" alt="Omaha SEO Pros" class="foot-logo" decoding="async">
         </div>
         <p style="line-height:1.6;margin-bottom:16px">Omaha SEO, web design and AI search optimization. A national agency with a Nebraska-born owner and a real stake in this community. Building since 2012.</p>
         <p style="margin:0"><a href="tel:18004818638" style="color:var(--amber);font-weight:700">1-800-481-8638</a><br>
@@ -2795,20 +2797,15 @@ if(form){
     document.addEventListener(ev,function(){interacted=true;},{once:true,passive:true});
   });
 
-  var a=2+Math.floor(Math.random()*7), b=2+Math.floor(Math.random()*7);
-  var mq=document.getElementById('mathQ'); if(mq) mq.textContent=a+' + '+b;
 
-  function say(kind,text){ fmsg.className='formmsg show '+kind; fmsg.textContent=text; fmsg.scrollIntoView({block:'nearest'}); }
+  function say(kind,text){ fmsg.className='formmsg show '+kind; fmsg.textContent=text; fmsg.scrollIntoView({block:'center'}); }
 
   form.addEventListener('submit',function(e){
     e.preventDefault();
     var hp=document.getElementById('_honey');
     if(hp && hp.value){ return; }
-    if(!interacted){ return; }
     if(Date.now()-loaded < 3500){ say('warn','Give the form a moment, then send again.'); return; }
 
-    var math=document.getElementById('f-math');
-    if(parseInt((math.value||'').trim(),10)!==a+b){ say('err','That arithmetic answer isn\u2019t right. Try once more.'); math.focus(); return; }
 
     var name=document.getElementById('f-name').value.trim(),
         email=document.getElementById('f-email').value.trim(),
@@ -3564,5 +3561,6 @@ mo.observe(p,{attributes:true,attributeFilter:['class']});
 })();
 </script>
 <script src="/lead-source.js"></script>
+<div class="zw-foot"><a href="https://eyetoad.com/" rel="noopener"><span class="zw-beat" aria-hidden="true">&#10084;</span><span>Need a website?</span></a></div>
 </body>
 </html>
